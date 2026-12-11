@@ -5,27 +5,27 @@ San Francisco Bay Area,California,US,Waymo One,live,fully-driverless,Waymo One a
 San Francisco Bay Area,California,US,Zoox,limited,waitlist-driverless,Zoox app (Explorers waitlist),7:00 AM – 11:00 PM,no,https://roboride.cc/cities/san-francisco,https://zoox.com,2026-12-09
 San Francisco Bay Area,California,US,Tesla Robotaxi,limited,supervised-safety-driver,Tesla Robotaxi app,6:00 AM – 12:00 AM,no,https://roboride.cc/cities/san-francisco,https://www.tesla.com/robotaxi,2026-12-09
 Los Angeles,California,US,Waymo One,live,fully-driverless,Waymo One app,24/7,no,https://roboride.cc/cities/los-angeles,https://waymo.com/waymo-one/los-angeles/,2026-12-09
-Austin,Texas,US,Tesla Robotaxi,live,fully-driverless,Tesla Robotaxi app,6:00 AM – 2:00 AM,no,https://roboride.cc/cities/austin,https://www.tesla.com/robotaxi,2026-12-09
+Austin,Texas,US,Tesla Robotaxi,live,fully-driverless,Tesla Robotaxi app,24/7,no,https://roboride.cc/cities/austin,https://www.tesla.com/robotaxi,2026-12-11
 Austin,Texas,US,Waymo One,live,fully-driverless,Uber app,24/7,no,https://roboride.cc/cities/austin,https://waymo.com/waymo-one/,2026-12-09
 Las Vegas,Nevada,US,Zoox,live,fully-driverless,Zoox app or Uber,6:00 AM – 3:00 AM,yes,https://roboride.cc/cities/las-vegas,https://www.uber.com/us/en/autonomous/zoox/,2026-12-11
 Las Vegas,Nevada,US,Waymo One,limited,fully-driverless,Waymo One app,24/7,yes,https://roboride.cc/cities/las-vegas,https://waymo.com/blog/shorts/las-airport/,2026-12-11
 Las Vegas,Nevada,US,Motional,live,fully-driverless,Uber app,24/7,no,https://roboride.cc/cities/las-vegas,https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/,2026-12-11
 Miami,Florida,US,Waymo One,live,fully-driverless,Waymo One app,24/7,no,https://roboride.cc/cities/miami,https://waymo.com/waymo-one/,2026-12-09
-Miami,Florida,US,Tesla Robotaxi,live,fully-driverless,Tesla Robotaxi app,6:00 AM – 2:00 AM,no,https://roboride.cc/cities/miami,https://www.tesla.com/robotaxi,2026-12-09
+Miami,Florida,US,Tesla Robotaxi,live,fully-driverless,Tesla Robotaxi app,24/7,no,https://roboride.cc/cities/miami,https://www.tesla.com/robotaxi,2026-12-11
 Atlanta,Georgia,US,Waymo One,live,fully-driverless,Uber app,24/7,no,https://roboride.cc/cities/atlanta,https://waymo.com/waymo-one/,2026-12-09
 Atlanta,Georgia,US,May Mobility,live,waitlist-driverless,Lyft app,7:00 AM – 10:00 PM,no,https://roboride.cc/cities/atlanta,https://maymobility.com,2026-12-09
 Dallas,Texas,US,Waymo One,live,fully-driverless,Waymo One app,24/7,no,https://roboride.cc/cities/dallas,https://waymo.com/waymo-one/,2026-12-09
-Dallas,Texas,US,Tesla Robotaxi,live,fully-driverless,Tesla Robotaxi app,6:00 AM – 2:00 AM,no,https://roboride.cc/cities/dallas,https://www.tesla.com/robotaxi,2026-12-09
+Dallas,Texas,US,Tesla Robotaxi,live,fully-driverless,Tesla Robotaxi app,24/7,no,https://roboride.cc/cities/dallas,https://www.tesla.com/robotaxi,2026-12-11
 Dallas,Texas,US,Avride (via Uber),live,supervised-safety-driver,Uber app,7:00 AM – 11:00 PM,no,https://roboride.cc/cities/dallas,https://www.avride.ai,2026-12-09
 Houston,Texas,US,Waymo One,live,fully-driverless,Waymo One app,24/7,no,https://roboride.cc/cities/houston,https://waymo.com/waymo-one/,2026-12-09
-Houston,Texas,US,Tesla Robotaxi,live,fully-driverless,Tesla Robotaxi app,6:00 AM – 2:00 AM,no,https://roboride.cc/cities/houston,https://www.tesla.com/robotaxi,2026-12-09
+Houston,Texas,US,Tesla Robotaxi,live,fully-driverless,Tesla Robotaxi app,24/7,no,https://roboride.cc/cities/houston,https://www.tesla.com/robotaxi,2026-12-11
 San Antonio,Texas,US,Waymo One,live,fully-driverless,Waymo One app,24/7,yes,https://roboride.cc/cities/san-antonio,https://waymo.com/waymo-one/,2026-12-09
-San Antonio,Texas,US,Tesla Robotaxi,live,fully-driverless,Tesla Robotaxi app,6:00 AM – 2:00 AM,no,https://roboride.cc/cities/san-antonio,https://www.tesla.com/robotaxi,2026-12-09
+San Antonio,Texas,US,Tesla Robotaxi,live,fully-driverless,Tesla Robotaxi app,24/7,no,https://roboride.cc/cities/san-antonio,https://www.tesla.com/robotaxi,2026-12-11
 San Diego,California,US,Waymo One,live,fully-driverless,Waymo One app,24/7,no,https://roboride.cc/cities/san-diego,https://waymo.com/waymo-one/,2026-12-09
 Orlando,Florida,US,Waymo One,live,fully-driverless,Waymo One app,24/7,no,https://roboride.cc/cities/orlando,https://waymo.com/waymo-one/,2026-12-09
-Orlando,Florida,US,Tesla Robotaxi,live,fully-driverless,Tesla Robotaxi app,6:00 AM – 2:00 AM,no,https://roboride.cc/cities/orlando,https://www.tesla.com/robotaxi,2026-12-09
+Orlando,Florida,US,Tesla Robotaxi,live,fully-driverless,Tesla Robotaxi app,24/7,no,https://roboride.cc/cities/orlando,https://www.tesla.com/robotaxi,2026-12-11
 Tampa,Florida,US,Waymo One,live,fully-driverless,Waymo One app,24/7,no,https://roboride.cc/cities/tampa,https://waymo.com/waymo-one/,2026-12-09
-Tampa,Florida,US,Tesla Robotaxi,live,fully-driverless,Tesla Robotaxi app,6:00 AM – 2:00 AM,no,https://roboride.cc/cities/tampa,https://www.tesla.com/robotaxi,2026-12-09
+Tampa,Florida,US,Tesla Robotaxi,live,fully-driverless,Tesla Robotaxi app,24/7,no,https://roboride.cc/cities/tampa,https://www.tesla.com/robotaxi,2026-12-11
 Nashville,Tennessee,US,Waymo One,live,fully-driverless,Waymo app or Lyft,24/7,yes,https://roboride.cc/cities/nashville,https://support.google.com/waymo/answer/14298153,2026-12-11
 Denver,Colorado,US,Waymo One,limited,fully-driverless,"Waymo app (waitlist, gradually adding riders)",24/7,no,https://roboride.cc/cities/denver,https://support.google.com/waymo/answer/9059119,2026-12-11
 Wuhan,Hubei,CN,Baidu Apollo Go,live,fully-driverless,Apollo Go app / Baidu Maps,24/7,yes,https://roboride.cc/cities/wuhan,https://www.apollogo.com,2026-12-09
