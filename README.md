@@ -35,6 +35,7 @@ Every row names the page it was read from and the day it was read. Maintained by
 - [Where is Waymo available? Every city, December 2026](https://roboride.cc/blog/where-is-waymo-available-cities-list)
 - [Which US airports have robotaxi pickups, December 2026](https://roboride.cc/blog/airport-robotaxi-pickup-guide-2026)
 - [How much does a Waymo cost?](https://roboride.cc/blog/how-much-does-waymo-cost)
+- [Tesla Robotaxi: how to ride, cities, prices and rules](https://roboride.cc/blog/tesla-robotaxi-how-to-ride-cities-price)
 
 ## License
 
