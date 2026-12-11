@@ -21,6 +21,6 @@ DXB,Dubai International Airport,Dubai,AE,sky-train-or-offsite,Baidu Apollo Go; W
 WUH,Wuhan Tianhe International Airport,Wuhan,CN,curbside-live,Baidu Apollo Go,Dedicated Apollo Go autonomous pickup bay at Terminal 3 ground transport center,26,https://roboride.cc/airports/wuh,https://www.apollogo.com,2026-12-09
 LHR,London Heathrow Airport,London,GB,not-available,,No robotaxi pickup at Heathrow yet; Wayve + Uber operates in central London zones,68,https://roboride.cc/airports/lhr,https://wayve.ai,2026-12-09
 AMS,Amsterdam Airport Schiphol,Amsterdam,NL,not-available,,No commercial robotaxi service in the Netherlands yet,54,https://roboride.cc/airports/ams,https://www.rdw.nl,2026-12-09
-JFK,John F. Kennedy International Airport,New York City,US,not-available,,No commercial driverless robotaxis in New York City yet,78,https://roboride.cc/airports/jfk,https://www.nyc.gov/site/tlc/index.page,2026-12-09
+JFK,John F. Kennedy International Airport,New York City,US,not-available,,No robotaxi at JFK: none runs anywhere in New York City,78,https://roboride.cc/airports/jfk,https://www.nyc.gov/site/tlc/index.page,2026-12-11
 HND,Tokyo Haneda Airport,Tokyo,JP,testing,,Waymo & Wayve/Nissan are testing in Tokyo; no public airport robotaxi curb yet,62,https://roboride.cc/airports/hnd,https://waymo.com,2026-12-09
 SIN,Singapore Changi Airport,Singapore,SG,not-available,,No public commercial robotaxi pickups at Changi Airport terminals,38,https://roboride.cc/airports/sin,https://www.lta.gov.sg,2026-12-09
