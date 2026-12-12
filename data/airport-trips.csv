@@ -1,0 +1,293 @@
+airport_code,destination,destination_lng,destination_lat,road_miles,minutes_without_traffic,robotaxi_operators,robotaxi_fare,roboride_page
+PHX,Downtown Phoenix,-112.0712,33.4457,4.6,15,Waymo,Waymo $19–$24,https://roboride.cc/airports/phx/to/downtown-phoenix
+PHX,Tempe / ASU,-111.9399,33.4255,5.3,17,Waymo,Waymo $20–$25,https://roboride.cc/airports/phx/to/tempe-asu
+PHX,Desert Botanical Garden,-111.944,33.4616,5.4,18,Waymo,Waymo $20–$26,https://roboride.cc/airports/phx/to/desert-botanical-garden
+PHX,Old Town Scottsdale,-111.9261,33.4942,8.1,27,Waymo,Waymo $27–$35,https://roboride.cc/airports/phx/to/old-town-scottsdale
+PHX,Chandler,-111.8413,33.3062,16.9,35,Waymo,Waymo $40–$52,https://roboride.cc/airports/phx/to/chandler
+PHX,"State Farm Stadium, Glendale",-112.2626,33.5276,20.3,43,,,https://roboride.cc/airports/phx/to/state-farm-stadium-glendale
+LAS,Allegiant Stadium,-115.1838,36.0909,2.3,8,Waymo; Zoox,Waymo $17–$22; Zoox $21–$24,https://roboride.cc/airports/las/to/allegiant-stadium
+LAS,The Strip,-115.1767,36.1126,3.1,10,Waymo; Zoox,Waymo $19–$24; Zoox $22–$26,https://roboride.cc/airports/las/to/the-strip
+LAS,The Sphere,-115.162,36.1208,3.3,11,Waymo; Zoox,Waymo $20–$25; Zoox $23–$27,https://roboride.cc/airports/las/to/the-sphere
+LAS,Las Vegas Convention Center,-115.1517,36.1316,4.2,14,Waymo; Zoox,Waymo $22–$28; Zoox $26–$30,https://roboride.cc/airports/las/to/las-vegas-convention-center
+LAS,Downtown / Fremont,-115.1439,36.1707,7.7,26,Waymo; Zoox,Waymo $33–$41; Zoox $37–$43,https://roboride.cc/airports/las/to/downtown-fremont
+LAS,Hoover Dam,-114.7377,36.0161,30.2,59,,,https://roboride.cc/airports/las/to/hoover-dam
+SJC,Downtown San Jose,-121.8907,37.3337,3.8,13,Waymo,Waymo $21–$27,https://roboride.cc/airports/sjc/to/downtown-san-jose
+SJC,Levi's Stadium,-121.9698,37.403,4.5,15,Waymo,Waymo $23–$29,https://roboride.cc/airports/sjc/to/levis-stadium
+SJC,Mountain View,-122.0839,37.3861,11.1,23,Waymo,Waymo $36–$46,https://roboride.cc/airports/sjc/to/mountain-view
+SJC,Palo Alto,-122.1612,37.4449,17.8,37,Waymo,Waymo $52–$66,https://roboride.cc/airports/sjc/to/palo-alto
+SJC,Stanford University,-122.1697,37.4275,17.8,37,Waymo,Waymo $52–$66,https://roboride.cc/airports/sjc/to/stanford-university
+SJC,Santa Cruz,-122.0308,36.9741,35.2,65,,,https://roboride.cc/airports/sjc/to/santa-cruz
+SJC,Mission District,-122.427,37.7596,49.4,82,Waymo,Waymo $116–$148,https://roboride.cc/airports/sjc/to/mission-district
+SJC,Ferry Building,-122.3937,37.7955,50.2,83,Waymo,Waymo $118–$150,https://roboride.cc/airports/sjc/to/ferry-building
+SJC,Downtown San Francisco,-122.4074,37.788,50.3,83,Waymo,Waymo $118–$150,https://roboride.cc/airports/sjc/to/downtown-san-francisco
+SJC,Monterey,-121.8947,36.6002,67.6,104,,,https://roboride.cc/airports/sjc/to/monterey
+SJC,Carmel-by-the-Sea,-121.9233,36.5552,71.5,108,,,https://roboride.cc/airports/sjc/to/carmel-by-the-sea
+SFO,Mission District,-122.427,37.7596,12.7,27,Waymo,Waymo $40–$52,https://roboride.cc/airports/sfo/to/mission-district
+SFO,Union Square,-122.4074,37.788,14.9,31,Waymo,Waymo $45–$58,https://roboride.cc/airports/sfo/to/union-square
+SFO,Ferry Building,-122.3937,37.7955,15.4,32,Waymo,Waymo $47–$59,https://roboride.cc/airports/sfo/to/ferry-building
+SFO,Fisherman's Wharf,-122.4177,37.808,16.7,35,Waymo,Waymo $50–$63,https://roboride.cc/airports/sfo/to/fishermans-wharf
+SFO,Downtown Oakland,-122.2711,37.8044,17.9,38,,,https://roboride.cc/airports/sfo/to/downtown-oakland
+SFO,Palo Alto,-122.1612,37.4449,21.8,46,Waymo,Waymo $62–$78,https://roboride.cc/airports/sfo/to/palo-alto
+SFO,UC Berkeley,-122.2585,37.8719,23.7,50,,,https://roboride.cc/airports/sfo/to/uc-berkeley
+SFO,Mountain View,-122.0839,37.3861,29.3,58,Waymo,Waymo $77–$98,https://roboride.cc/airports/sfo/to/mountain-view
+SFO,Napa,-122.2869,38.2975,60.1,95,,,https://roboride.cc/airports/sfo/to/napa
+BNA,Nissan Stadium,-86.7713,36.1665,7.6,25,Waymo,Waymo $28–$36,https://roboride.cc/airports/bna/to/nissan-stadium
+BNA,Gaylord Opryland,-86.6936,36.2117,7.6,25,,,https://roboride.cc/airports/bna/to/gaylord-opryland
+BNA,The Gulch,-86.7897,36.1516,8.3,28,Waymo,Waymo $30–$38,https://roboride.cc/airports/bna/to/the-gulch
+BNA,Franklin,-86.8689,35.9251,22.5,47,,,https://roboride.cc/airports/bna/to/franklin
+SAT,Pearl District,-98.4801,29.4431,8.1,27,Waymo,Waymo $26–$33,https://roboride.cc/airports/sat/to/pearl-district
+SAT,River Walk,-98.4885,29.4246,9.8,20,Waymo,Waymo $25–$32,https://roboride.cc/airports/sat/to/river-walk
+SAT,New Braunfels,-98.1245,29.703,30.5,59,,,https://roboride.cc/airports/sat/to/new-braunfels
+SAT,Fredericksburg,-98.872,30.2752,72.5,110,,,https://roboride.cc/airports/sat/to/fredericksburg
+SAT,Austin Airport (AUS),-97.6664,30.1975,85.1,125,,,https://roboride.cc/airports/sat/to/austin-airport-aus
+LAX,"SoFi Stadium, Inglewood",-118.339,33.9535,5.2,17,,,https://roboride.cc/airports/lax/to/sofi-stadium-inglewood
+LAX,Santa Monica Pier,-118.4962,34.0094,8.8,29,,,https://roboride.cc/airports/lax/to/santa-monica-pier
+LAX,Beverly Hills,-118.4017,34.0696,11.3,24,,,https://roboride.cc/airports/lax/to/beverly-hills
+LAX,USC (University Park),-118.2851,34.0224,11.5,24,,,https://roboride.cc/airports/lax/to/usc-university-park
+LAX,West Hollywood,-118.3617,34.09,13.6,28,,,https://roboride.cc/airports/lax/to/west-hollywood
+LAX,Downtown LA,-118.2673,34.043,13.7,29,,,https://roboride.cc/airports/lax/to/downtown-la
+LAX,Union Station,-118.2365,34.0562,16.2,34,,,https://roboride.cc/airports/lax/to/union-station
+LAX,Universal Studios Hollywood,-118.3534,34.1381,17.8,37,,,https://roboride.cc/airports/lax/to/universal-studios-hollywood
+LAX,Downtown Long Beach,-118.1937,33.7701,21.9,46,,,https://roboride.cc/airports/lax/to/downtown-long-beach
+LAX,Long Beach Cruise Terminal,-118.1897,33.7526,23.2,49,,,https://roboride.cc/airports/lax/to/long-beach-cruise-terminal
+LAX,Pasadena,-118.15,34.1456,26.2,54,,,https://roboride.cc/airports/lax/to/pasadena
+LAX,"Disneyland, Anaheim",-117.919,33.8121,37.7,68,,,https://roboride.cc/airports/lax/to/disneyland-anaheim
+LAX,Huntington Beach Pier,-118.0047,33.6553,39,69,,,https://roboride.cc/airports/lax/to/huntington-beach-pier
+LAX,Newport Beach (Balboa Peninsula),-117.8975,33.6008,48.2,80,,,https://roboride.cc/airports/lax/to/newport-beach-balboa-peninsula
+LAX,Irvine Spectrum,-117.7434,33.649,55.3,89,,,https://roboride.cc/airports/lax/to/irvine-spectrum
+LAX,Dana Point,-117.6981,33.4672,67,103,,,https://roboride.cc/airports/lax/to/dana-point
+OAK,Downtown Oakland,-122.2712,37.8044,8.9,30,,,https://roboride.cc/airports/oak/to/downtown-oakland
+OAK,San Francisco Airport (SFO),-122.379,37.6213,13.8,29,,,https://roboride.cc/airports/oak/to/san-francisco-airport-sfo
+OAK,Ferry Building,-122.3937,37.7955,14.2,30,,,https://roboride.cc/airports/oak/to/ferry-building
+OAK,Berkeley,-122.2727,37.8716,14.5,31,,,https://roboride.cc/airports/oak/to/berkeley
+OAK,Downtown San Francisco,-122.4074,37.788,14.7,31,,,https://roboride.cc/airports/oak/to/downtown-san-francisco
+OAK,Mission District,-122.427,37.7596,15.1,32,,,https://roboride.cc/airports/oak/to/mission-district
+OAK,Walnut Creek,-122.0652,37.9101,20.5,43,,,https://roboride.cc/airports/oak/to/walnut-creek
+OAK,Palo Alto,-122.1612,37.4449,24,50,,,https://roboride.cc/airports/oak/to/palo-alto
+OAK,Pleasanton,-121.8747,37.6624,24.6,52,,,https://roboride.cc/airports/oak/to/pleasanton
+OAK,San Jose Airport (SJC),-121.9289,37.3639,37,67,,,https://roboride.cc/airports/oak/to/san-jose-airport-sjc
+OAK,Napa,-122.2869,38.2975,51.9,85,,,https://roboride.cc/airports/oak/to/napa
+OAK,Tracy,-121.4261,37.7397,55.6,89,,,https://roboride.cc/airports/oak/to/tracy
+OAK,Santa Rosa,-122.7144,38.4405,73,110,,,https://roboride.cc/airports/oak/to/santa-rosa
+SAN,San Diego cruise ship terminal,-117.1739,32.7166,2.1,7,,,https://roboride.cc/airports/san/to/san-diego-cruise-ship-terminal
+SAN,Gaslamp Quarter,-117.1602,32.7115,3.2,11,,,https://roboride.cc/airports/san/to/gaslamp-quarter
+SAN,San Diego Zoo,-117.149,32.7353,3.3,11,,,https://roboride.cc/airports/san/to/san-diego-zoo
+SAN,La Jolla,-117.2713,32.8328,10.5,22,,,https://roboride.cc/airports/san/to/la-jolla
+SAN,Carlsbad,-117.3506,33.1581,39.3,70,,,https://roboride.cc/airports/san/to/carlsbad
+SAN,Oceanside,-117.3795,33.1959,43.1,74,,,https://roboride.cc/airports/san/to/oceanside
+SAN,Temecula,-117.1484,33.4936,67.3,103,,,https://roboride.cc/airports/san/to/temecula
+SAN,"Disneyland, Anaheim",-117.919,33.8121,109.4,154,,,https://roboride.cc/airports/san/to/disneyland-anaheim
+AUS,Circuit of the Americas (COTA),-97.6411,30.1328,6,20,,,https://roboride.cc/airports/aus/to/circuit-of-the-americas-cota
+AUS,South Congress,-97.7495,30.2495,7.8,26,,,https://roboride.cc/airports/aus/to/south-congress
+AUS,Downtown Austin,-97.7431,30.2672,8.5,28,,,https://roboride.cc/airports/aus/to/downtown-austin
+AUS,The Domain,-97.7253,30.4021,18.6,39,,,https://roboride.cc/airports/aus/to/the-domain
+AUS,Round Rock,-97.6789,30.5083,27.5,55,,,https://roboride.cc/airports/aus/to/round-rock
+AUS,Georgetown,-97.6772,30.6327,38.5,69,,,https://roboride.cc/airports/aus/to/georgetown
+ATL,Mercedes-Benz Stadium,-84.4008,33.7554,10.3,22,,,https://roboride.cc/airports/atl/to/mercedes-benz-stadium
+ATL,Georgia Aquarium,-84.3951,33.7634,11.1,23,,,https://roboride.cc/airports/atl/to/georgia-aquarium
+ATL,Midtown Atlanta,-84.3831,33.7838,13.1,27,,,https://roboride.cc/airports/atl/to/midtown-atlanta
+ATL,Buckhead,-84.3795,33.839,17.9,38,,,https://roboride.cc/airports/atl/to/buckhead
+ATL,Alpharetta (Avalon),-84.2766,34.0703,39.6,70,,,https://roboride.cc/airports/atl/to/alpharetta-avalon
+ATL,Athens (University of Georgia),-83.3773,33.948,81.8,121,,,https://roboride.cc/airports/atl/to/athens-university-of-georgia
+MIA,Coral Gables,-80.2586,25.7495,4.7,16,,,https://roboride.cc/airports/mia/to/coral-gables
+MIA,Wynwood,-80.1995,25.8011,7,23,,,https://roboride.cc/airports/mia/to/wynwood
+MIA,Brickell,-80.1936,25.7672,7.9,26,,,https://roboride.cc/airports/mia/to/brickell
+MIA,PortMiami cruise terminals,-80.169,25.7781,9.5,20,,,https://roboride.cc/airports/mia/to/portmiami-cruise-terminals
+MIA,"South Beach, Miami Beach",-80.1301,25.7826,12.6,26,,,https://roboride.cc/airports/mia/to/south-beach-miami-beach
+MIA,Hard Rock Stadium,-80.2389,25.958,14.8,31,,,https://roboride.cc/airports/mia/to/hard-rock-stadium
+MIA,Aventura Mall,-80.1428,25.9575,18.3,38,,,https://roboride.cc/airports/mia/to/aventura-mall
+MIA,Hollywood Beach,-80.1176,26.0175,23.8,50,,,https://roboride.cc/airports/mia/to/hollywood-beach
+MIA,Fort Lauderdale (Las Olas),-80.1373,26.1193,31,60,,,https://roboride.cc/airports/mia/to/fort-lauderdale-las-olas
+MIA,Key Largo,-80.4475,25.0865,64,99,,,https://roboride.cc/airports/mia/to/key-largo
+IAH,Downtown Houston,-95.3698,29.7604,20.4,43,,,https://roboride.cc/airports/iah/to/downtown-houston
+IAH,Galleria,-95.4613,29.7399,24,50,,,https://roboride.cc/airports/iah/to/galleria
+IAH,Medical Center,-95.3977,29.7079,25.3,53,,,https://roboride.cc/airports/iah/to/medical-center
+IAH,Hobby Airport (HOU),-95.2789,29.6454,30.9,59,,,https://roboride.cc/airports/iah/to/hobby-airport-hou
+IAH,Katy,-95.8244,29.7858,41.2,72,,,https://roboride.cc/airports/iah/to/katy
+IAH,Galveston cruise terminals,-94.7925,29.3104,73.4,111,,,https://roboride.cc/airports/iah/to/galveston-cruise-terminals
+HOU,Medical Center,-95.3977,29.7079,10.7,22,,,https://roboride.cc/airports/hou/to/medical-center
+HOU,Downtown Houston,-95.3698,29.7604,12.3,26,,,https://roboride.cc/airports/hou/to/downtown-houston
+HOU,Galleria,-95.4613,29.7399,16.3,34,,,https://roboride.cc/airports/hou/to/galleria
+HOU,Bush Intercontinental Airport (IAH),-95.3368,29.9902,30.8,59,,,https://roboride.cc/airports/hou/to/bush-intercontinental-airport-iah
+HOU,Katy,-95.8244,29.7858,43.7,75,,,https://roboride.cc/airports/hou/to/katy
+HOU,Galveston cruise terminals,-94.7925,29.3104,47.8,80,,,https://roboride.cc/airports/hou/to/galveston-cruise-terminals
+HOU,The Woodlands,-95.4613,30.1658,48.1,80,,,https://roboride.cc/airports/hou/to/the-woodlands
+DFW,"AT&T Stadium, Arlington",-97.0945,32.7473,14.1,30,,,https://roboride.cc/airports/dfw/to/att-stadium-arlington
+DFW,Uptown Dallas,-96.8018,32.7894,20.2,42,,,https://roboride.cc/airports/dfw/to/uptown-dallas
+DFW,Deep Ellum,-96.7834,32.784,21.7,45,,,https://roboride.cc/airports/dfw/to/deep-ellum
+DFW,Fort Worth Stockyards,-97.3473,32.7894,24.8,52,,,https://roboride.cc/airports/dfw/to/fort-worth-stockyards
+DFW,Downtown Fort Worth,-97.3308,32.7555,25.1,52,,,https://roboride.cc/airports/dfw/to/downtown-fort-worth
+DFW,Frisco,-96.8236,33.1507,27.4,55,,,https://roboride.cc/airports/dfw/to/frisco
+DAL,Uptown Dallas,-96.8018,32.7894,6.3,21,,,https://roboride.cc/airports/dal/to/uptown-dallas
+DAL,Deep Ellum,-96.7834,32.784,7.5,25,,,https://roboride.cc/airports/dal/to/deep-ellum
+DAL,DFW Airport,-97.0403,32.8998,14.8,31,,,https://roboride.cc/airports/dal/to/dfw-airport
+DAL,"Gaylord Texan, Grapevine",-97.0759,32.9505,19,40,,,https://roboride.cc/airports/dal/to/gaylord-texan-grapevine
+DAL,Plano,-96.6989,33.0198,19,40,,,https://roboride.cc/airports/dal/to/plano
+DAL,"AT&T Stadium, Arlington",-97.0945,32.7473,20.1,42,,,https://roboride.cc/airports/dal/to/att-stadium-arlington
+DAL,Frisco,-96.8236,33.1507,26.9,55,,,https://roboride.cc/airports/dal/to/frisco
+DAL,McKinney,-96.6398,33.1972,34.7,64,,,https://roboride.cc/airports/dal/to/mckinney
+DAL,Downtown Fort Worth,-97.3308,32.7555,36.5,66,,,https://roboride.cc/airports/dal/to/downtown-fort-worth
+DAL,Denton,-97.1331,33.2148,38.6,69,,,https://roboride.cc/airports/dal/to/denton
+MCO,Downtown Orlando,-81.3792,28.5383,11,23,,,https://roboride.cc/airports/mco/to/downtown-orlando
+MCO,Orange County Convention Center,-81.469,28.4248,12.5,26,,,https://roboride.cc/airports/mco/to/orange-county-convention-center
+MCO,International Drive (ICON Park),-81.469,28.4433,12.6,26,,,https://roboride.cc/airports/mco/to/international-drive-icon-park
+MCO,Universal Orlando Resort,-81.4678,28.4743,13,27,,,https://roboride.cc/airports/mco/to/universal-orlando-resort
+MCO,Kissimmee,-81.4078,28.292,14.6,31,,,https://roboride.cc/airports/mco/to/kissimmee
+MCO,Walt Disney World (Disney Springs),-81.5195,28.3709,17.3,36,,,https://roboride.cc/airports/mco/to/walt-disney-world-disney-springs
+MCO,Port Canaveral cruise terminals,-80.6266,28.4101,53,86,,,https://roboride.cc/airports/mco/to/port-canaveral-cruise-terminals
+MCO,Cocoa Beach,-80.6078,28.32,55.4,89,,,https://roboride.cc/airports/mco/to/cocoa-beach
+TPA,Port Tampa Bay cruise terminals,-82.4466,27.9415,7.4,25,,,https://roboride.cc/airports/tpa/to/port-tampa-bay-cruise-terminals
+TPA,Ybor City,-82.4375,27.9602,7.6,25,,,https://roboride.cc/airports/tpa/to/ybor-city
+TPA,Downtown St. Petersburg,-82.64,27.7731,19.8,41,,,https://roboride.cc/airports/tpa/to/downtown-st-petersburg
+TPA,Clearwater Beach,-82.827,27.9779,22.9,48,,,https://roboride.cc/airports/tpa/to/clearwater-beach
+TPA,St. Pete Beach,-82.7412,27.7253,27.5,55,,,https://roboride.cc/airports/tpa/to/st-pete-beach
+TPA,Bradenton,-82.5748,27.4989,42.3,73,,,https://roboride.cc/airports/tpa/to/bradenton
+TPA,Anna Maria Island,-82.7337,27.53,42.4,73,,,https://roboride.cc/airports/tpa/to/anna-maria-island
+TPA,Sarasota,-82.5307,27.3364,56.5,90,,,https://roboride.cc/airports/tpa/to/sarasota
+TPA,Walt Disney World (Disney Springs),-81.5195,28.3709,86.4,126,,,https://roboride.cc/airports/tpa/to/walt-disney-world-disney-springs
+TPA,Kissimmee,-81.4078,28.292,92.1,133,,,https://roboride.cc/airports/tpa/to/kissimmee
+TPA,Universal Orlando Resort,-81.4678,28.4743,94,136,,,https://roboride.cc/airports/tpa/to/universal-orlando-resort
+TPA,Downtown Orlando,-81.3792,28.5383,102.8,146,,,https://roboride.cc/airports/tpa/to/downtown-orlando
+DEN,Cherry Creek,-104.953,39.717,22.6,47,,,https://roboride.cc/airports/den/to/cherry-creek
+DEN,"Union Station, Denver",-105.0002,39.7527,24,50,,,https://roboride.cc/airports/den/to/union-station-denver
+DEN,Boulder (Pearl Street),-105.2797,40.0176,43.5,75,,,https://roboride.cc/airports/den/to/boulder-pearl-street
+DEN,Estes Park,-105.5217,40.3772,73.6,111,,,https://roboride.cc/airports/den/to/estes-park
+DEN,Winter Park,-105.7631,39.8917,74,111,,,https://roboride.cc/airports/den/to/winter-park
+DEN,Colorado Springs,-104.8214,38.8339,91,132,,,https://roboride.cc/airports/den/to/colorado-springs
+DEN,Breckenridge,-106.0384,39.4817,98.6,141,,,https://roboride.cc/airports/den/to/breckenridge
+DEN,Vail,-106.3742,39.6403,117.2,164,,,https://roboride.cc/airports/den/to/vail
+ORD,Midway Airport (MDW),-87.7522,41.7868,19.5,41,,,https://roboride.cc/airports/ord/to/midway-airport-mdw
+ORD,"Union Station, Chicago",-87.6403,41.8787,19.5,41,,,https://roboride.cc/airports/ord/to/union-station-chicago
+ORD,River North / Magnificent Mile,-87.6244,41.8949,19.9,42,,,https://roboride.cc/airports/ord/to/river-north-magnificent-mile
+ORD,Downtown Chicago (The Loop),-87.6233,41.8826,20.4,43,,,https://roboride.cc/airports/ord/to/downtown-chicago-the-loop
+ORD,McCormick Place,-87.6167,41.8512,22,46,,,https://roboride.cc/airports/ord/to/mccormick-place
+ORD,Downtown Milwaukee,-87.9065,43.0389,94.2,136,,,https://roboride.cc/airports/ord/to/downtown-milwaukee
+BOS,Seaport District,-71.0445,42.3519,2.6,9,,,https://roboride.cc/airports/bos/to/seaport-district
+BOS,South Station,-71.0552,42.3522,3.2,11,,,https://roboride.cc/airports/bos/to/south-station
+BOS,North Station (TD Garden),-71.0621,42.3663,3.4,11,,,https://roboride.cc/airports/bos/to/north-station-td-garden
+BOS,Back Bay / Copley Square,-71.0772,42.3496,4.6,15,,,https://roboride.cc/airports/bos/to/back-bay-copley-square
+BOS,"Harvard Square, Cambridge",-71.119,42.3736,7.2,24,,,https://roboride.cc/airports/bos/to/harvard-square-cambridge
+BOS,Salem,-70.8967,42.5195,15.5,32,,,https://roboride.cc/airports/bos/to/salem
+BOS,Providence,-71.4128,41.824,54.7,88,,,https://roboride.cc/airports/bos/to/providence
+BOS,"Portsmouth, New Hampshire",-70.7626,43.0718,64.5,100,,,https://roboride.cc/airports/bos/to/portsmouth-new-hampshire
+BOS,Cape Cod (Hyannis),-70.2962,41.6525,78.6,117,,,https://roboride.cc/airports/bos/to/cape-cod-hyannis
+BOS,"Newport, Rhode Island",-71.3128,41.4901,80,119,,,https://roboride.cc/airports/bos/to/newport-rhode-island
+BUR,Universal Studios Hollywood,-118.3534,34.1381,5.5,18,,,https://roboride.cc/airports/bur/to/universal-studios-hollywood
+BUR,Hollywood Bowl,-118.3391,34.1122,8,27,,,https://roboride.cc/airports/bur/to/hollywood-bowl
+BUR,Hollywood (Hollywood & Highland),-118.3387,34.1017,8.9,30,,,https://roboride.cc/airports/bur/to/hollywood-hollywood-and-highland
+BUR,West Hollywood,-118.3617,34.09,9.8,21,,,https://roboride.cc/airports/bur/to/west-hollywood
+BUR,Beverly Hills,-118.4017,34.0696,12,25,,,https://roboride.cc/airports/bur/to/beverly-hills
+BUR,Downtown LA,-118.2673,34.043,15.5,32,,,https://roboride.cc/airports/bur/to/downtown-la
+BUR,Pasadena,-118.1445,34.1478,16.4,34,,,https://roboride.cc/airports/bur/to/pasadena
+BUR,USC (University Park),-118.2851,34.0224,16.7,35,,,https://roboride.cc/airports/bur/to/usc-university-park
+BUR,Santa Monica Pier,-118.4962,34.0094,19.7,41,,,https://roboride.cc/airports/bur/to/santa-monica-pier
+BUR,"SoFi Stadium, Inglewood",-118.339,33.9535,21.9,46,,,https://roboride.cc/airports/bur/to/sofi-stadium-inglewood
+BUR,LAX Airport,-118.4085,33.9416,23.2,49,,,https://roboride.cc/airports/bur/to/lax-airport
+BUR,"Disneyland, Anaheim",-117.919,33.8121,47.1,79,,,https://roboride.cc/airports/bur/to/disneyland-anaheim
+BUR,Santa Barbara,-119.6982,34.4208,99.8,143,,,https://roboride.cc/airports/bur/to/santa-barbara
+LGB,Downtown Long Beach,-118.1937,33.7701,5.2,17,,,https://roboride.cc/airports/lgb/to/downtown-long-beach
+LGB,Long Beach Cruise Terminal & Queen Mary,-118.1897,33.7529,6.4,21,,,https://roboride.cc/airports/lgb/to/long-beach-cruise-terminal-and-queen-mary
+LGB,San Pedro cruise terminal,-118.2783,33.7445,11.3,24,,,https://roboride.cc/airports/lgb/to/san-pedro-cruise-terminal
+LGB,"Disneyland, Anaheim",-117.919,33.8121,17.1,36,,,https://roboride.cc/airports/lgb/to/disneyland-anaheim
+LGB,Anaheim Convention Center,-117.9197,33.8003,17.1,36,,,https://roboride.cc/airports/lgb/to/anaheim-convention-center
+LGB,Huntington Beach Pier,-117.9997,33.6553,18.2,38,,,https://roboride.cc/airports/lgb/to/huntington-beach-pier
+LGB,USC (University Park),-118.2851,34.0224,20.6,43,,,https://roboride.cc/airports/lgb/to/usc-university-park
+LGB,Downtown LA,-118.2673,34.043,21.7,45,,,https://roboride.cc/airports/lgb/to/downtown-la
+LGB,LAX Airport,-118.4085,33.9416,21.8,46,,,https://roboride.cc/airports/lgb/to/lax-airport
+LGB,John Wayne Airport (SNA),-117.8675,33.6762,24.4,51,,,https://roboride.cc/airports/lgb/to/john-wayne-airport-sna
+LGB,Newport Beach (Balboa Peninsula),-117.8975,33.6008,26.8,55,,,https://roboride.cc/airports/lgb/to/newport-beach-balboa-peninsula
+LGB,West Hollywood,-118.3617,34.09,28.6,57,,,https://roboride.cc/airports/lgb/to/west-hollywood
+LGB,Beverly Hills,-118.4017,34.0696,28.9,57,,,https://roboride.cc/airports/lgb/to/beverly-hills
+LGB,Santa Monica,-118.4962,34.0094,30.4,59,,,https://roboride.cc/airports/lgb/to/santa-monica
+LGB,Irvine Spectrum,-117.7434,33.649,33.5,63,,,https://roboride.cc/airports/lgb/to/irvine-spectrum
+LGB,Dana Point,-117.6981,33.4672,45.6,77,,,https://roboride.cc/airports/lgb/to/dana-point
+SNA,Newport Beach (Balboa Peninsula),-117.8975,33.6008,7,23,,,https://roboride.cc/airports/sna/to/newport-beach-balboa-peninsula
+SNA,Irvine Spectrum,-117.7434,33.649,9.4,20,,,https://roboride.cc/airports/sna/to/irvine-spectrum
+SNA,Huntington Beach Pier,-117.9997,33.6553,9.9,21,,,https://roboride.cc/airports/sna/to/huntington-beach-pier
+SNA,Anaheim Convention Center,-117.9197,33.8003,11.6,24,,,https://roboride.cc/airports/sna/to/anaheim-convention-center
+SNA,"Disneyland, Anaheim",-117.919,33.8121,12.6,26,,,https://roboride.cc/airports/sna/to/disneyland-anaheim
+SNA,Laguna Beach,-117.7854,33.5427,13.3,28,,,https://roboride.cc/airports/sna/to/laguna-beach
+SNA,Dana Point,-117.6981,33.4672,22.3,47,,,https://roboride.cc/airports/sna/to/dana-point
+SNA,Downtown Long Beach,-118.1937,33.7701,25.4,53,,,https://roboride.cc/airports/sna/to/downtown-long-beach
+SNA,Downtown LA,-118.2673,34.043,43.8,75,,,https://roboride.cc/airports/sna/to/downtown-la
+SNA,LAX Airport,-118.4085,33.9416,46.2,78,,,https://roboride.cc/airports/sna/to/lax-airport
+SNA,West Hollywood,-118.3617,34.09,51.5,84,,,https://roboride.cc/airports/sna/to/west-hollywood
+SNA,Beverly Hills,-118.4017,34.0696,52.4,85,,,https://roboride.cc/airports/sna/to/beverly-hills
+SNA,Santa Monica,-118.4962,34.0094,54.8,88,,,https://roboride.cc/airports/sna/to/santa-monica
+SNA,Downtown San Diego,-117.1611,32.7157,99.7,143,,,https://roboride.cc/airports/sna/to/downtown-san-diego
+FLL,Port Everglades cruise terminals,-80.1196,26.0938,3,10,,,https://roboride.cc/airports/fll/to/port-everglades-cruise-terminals
+FLL,"Las Olas Boulevard, Fort Lauderdale",-80.1366,26.1189,4.1,14,,,https://roboride.cc/airports/fll/to/las-olas-boulevard-fort-lauderdale
+FLL,Hollywood Beach,-80.1176,26.0175,5.7,19,,,https://roboride.cc/airports/fll/to/hollywood-beach
+FLL,Fort Lauderdale Beach,-80.1037,26.1224,5.7,19,,,https://roboride.cc/airports/fll/to/fort-lauderdale-beach
+FLL,Wynwood,-80.1995,25.8011,24.5,51,,,https://roboride.cc/airports/fll/to/wynwood
+FLL,Miami Beach,-80.13,25.7907,25.1,53,,,https://roboride.cc/airports/fll/to/miami-beach
+FLL,Boca Raton,-80.1289,26.3683,26.1,54,,,https://roboride.cc/airports/fll/to/boca-raton
+FLL,PortMiami cruise terminals,-80.1794,25.7781,26.3,54,,,https://roboride.cc/airports/fll/to/portmiami-cruise-terminals
+FLL,Miami Airport (MIA),-80.287,25.7959,26.9,55,,,https://roboride.cc/airports/fll/to/miami-airport-mia
+FLL,Brickell,-80.1936,25.7672,27.4,55,,,https://roboride.cc/airports/fll/to/brickell
+FLL,Coral Gables,-80.2586,25.7495,30,58,,,https://roboride.cc/airports/fll/to/coral-gables
+FLL,West Palm Beach,-80.0534,26.7153,57.2,91,,,https://roboride.cc/airports/fll/to/west-palm-beach
+FLL,Key Largo,-80.4475,25.0865,90.5,131,,,https://roboride.cc/airports/fll/to/key-largo
+SEA,Downtown Seattle & Pike Place Market,-122.3422,47.6097,14.2,30,,,https://roboride.cc/airports/sea/to/downtown-seattle-and-pike-place-market
+SEA,Pier 66 cruise terminal (Bell Street),-122.3505,47.6114,14.5,30,,,https://roboride.cc/airports/sea/to/pier-66-cruise-terminal-bell-street
+SEA,Space Needle,-122.3493,47.6205,15.3,32,,,https://roboride.cc/airports/sea/to/space-needle
+SEA,Bellevue,-122.2015,47.6101,15.5,33,,,https://roboride.cc/airports/sea/to/bellevue
+SEA,Pier 91 cruise terminal (Smith Cove),-122.3826,47.6303,16.5,35,,,https://roboride.cc/airports/sea/to/pier-91-cruise-terminal-smith-cove
+DCA,National Mall,-77.0353,38.8895,3.4,11,,,https://roboride.cc/airports/dca/to/national-mall
+DCA,Old Town Alexandria,-77.0469,38.8048,4.2,14,,,https://roboride.cc/airports/dca/to/old-town-alexandria
+DCA,"Union Station, Washington",-77.0063,38.8973,4.6,15,,,https://roboride.cc/airports/dca/to/union-station-washington
+DCA,Georgetown,-77.0654,38.9097,5.5,18,,,https://roboride.cc/airports/dca/to/georgetown
+DCA,National Harbor,-77.0171,38.7826,6.2,21,,,https://roboride.cc/airports/dca/to/national-harbor
+DCA,Fairfax,-77.3064,38.8462,18.5,39,,,https://roboride.cc/airports/dca/to/fairfax
+DCA,Dulles Airport (IAD),-77.4565,38.9531,30.2,59,,,https://roboride.cc/airports/dca/to/dulles-airport-iad
+DCA,Annapolis,-76.4922,38.9784,39.2,69,,,https://roboride.cc/airports/dca/to/annapolis
+DCA,Baltimore Inner Harbor,-76.6131,39.2858,48.2,80,,,https://roboride.cc/airports/dca/to/baltimore-inner-harbor
+IAD,Reston Town Center,-77.358,38.9586,6.8,23,,,https://roboride.cc/airports/iad/to/reston-town-center
+IAD,Tysons,-77.2311,38.9187,15.8,33,,,https://roboride.cc/airports/iad/to/tysons
+IAD,Leesburg,-77.5636,39.1157,16.2,34,,,https://roboride.cc/airports/iad/to/leesburg
+IAD,Manassas,-77.4753,38.7509,17.9,38,,,https://roboride.cc/airports/iad/to/manassas
+IAD,"Arlington, Virginia",-77.091,38.8816,25.9,53,,,https://roboride.cc/airports/iad/to/arlington-virginia
+IAD,Georgetown,-77.0654,38.9097,27.2,55,,,https://roboride.cc/airports/iad/to/georgetown
+IAD,"Downtown Washington, near the White House",-77.0336,38.899,29.5,58,,,https://roboride.cc/airports/iad/to/downtown-washington-near-the-white-house
+IAD,Old Town Alexandria,-77.0469,38.8048,31.1,60,,,https://roboride.cc/airports/iad/to/old-town-alexandria
+IAD,Winchester,-78.1633,39.1857,52.7,86,,,https://roboride.cc/airports/iad/to/winchester
+IAD,BWI Airport,-76.6684,39.1774,57.6,92,,,https://roboride.cc/airports/iad/to/bwi-airport
+IAD,Baltimore Inner Harbor,-76.6131,39.2858,64.9,101,,,https://roboride.cc/airports/iad/to/baltimore-inner-harbor
+LGA,Grand Central Terminal,-73.9772,40.7527,7.2,24,,,https://roboride.cc/airports/lga/to/grand-central-terminal
+LGA,Midtown Manhattan (Times Square),-73.9855,40.758,7.7,25,,,https://roboride.cc/airports/lga/to/midtown-manhattan-times-square
+LGA,Penn Station,-73.9935,40.7506,8.3,28,,,https://roboride.cc/airports/lga/to/penn-station
+LGA,Manhattan Cruise Terminal,-73.9993,40.7686,8.4,28,,,https://roboride.cc/airports/lga/to/manhattan-cruise-terminal
+LGA,Downtown Brooklyn,-73.9903,40.6928,10.8,23,,,https://roboride.cc/airports/lga/to/downtown-brooklyn
+LGA,Lower Manhattan (Wall Street),-74.0113,40.7074,11.1,23,,,https://roboride.cc/airports/lga/to/lower-manhattan-wall-street
+LGA,Jersey City (Exchange Place),-74.0329,40.7163,11.9,25,,,https://roboride.cc/airports/lga/to/jersey-city-exchange-place
+LGA,JFK Airport,-73.7781,40.6413,13.6,29,,,https://roboride.cc/airports/lga/to/jfk-airport
+LGA,MetLife Stadium,-74.0745,40.8135,13.8,29,,,https://roboride.cc/airports/lga/to/metlife-stadium
+LGA,Newark Airport (EWR),-74.1745,40.6895,21.6,45,,,https://roboride.cc/airports/lga/to/newark-airport-ewr
+EWR,Jersey City (Exchange Place),-74.0329,40.7163,9.8,21,,,https://roboride.cc/airports/ewr/to/jersey-city-exchange-place
+EWR,Lower Manhattan (Wall Street),-74.0113,40.7074,11.1,23,,,https://roboride.cc/airports/ewr/to/lower-manhattan-wall-street
+EWR,Downtown Brooklyn,-73.9903,40.6928,12.4,26,,,https://roboride.cc/airports/ewr/to/downtown-brooklyn
+EWR,MetLife Stadium,-74.0745,40.8135,12.8,27,,,https://roboride.cc/airports/ewr/to/metlife-stadium
+EWR,Penn Station,-73.9935,40.7506,13.3,28,,,https://roboride.cc/airports/ewr/to/penn-station
+EWR,Midtown Manhattan (Times Square),-73.9855,40.758,14,29,,,https://roboride.cc/airports/ewr/to/midtown-manhattan-times-square
+EWR,Grand Central Terminal,-73.9772,40.7527,14.4,30,,,https://roboride.cc/airports/ewr/to/grand-central-terminal
+AUH,Yas Island,54.607,24.4836,5.7,19,WeRide,WeRide AED 60–AED 70,https://roboride.cc/airports/auh/to/yas-island
+AUH,Saadiyat Island,54.3981,24.5337,22.2,47,WeRide,WeRide AED 129–AED 152,https://roboride.cc/airports/auh/to/saadiyat-island
+DXB,Downtown Dubai,55.2744,25.1972,8.7,29,,,https://roboride.cc/airports/dxb/to/downtown-dubai
+DXB,Dubai Marina,55.1403,25.0805,23.6,49,,,https://roboride.cc/airports/dxb/to/dubai-marina
+WUH,Hankou,114.2896,30.5818,18.9,40,,,https://roboride.cc/airports/wuh/to/hankou
+WUH,Optics Valley,114.404,30.506,28.7,57,,,https://roboride.cc/airports/wuh/to/optics-valley
+LHR,Kensington,-0.174,51.4941,15.6,33,,,https://roboride.cc/airports/lhr/to/kensington
+LHR,Central / Soho,-0.1347,51.5101,18,38,,,https://roboride.cc/airports/lhr/to/central-soho
+LHR,Shoreditch,-0.0786,51.5229,21.2,45,,,https://roboride.cc/airports/lhr/to/shoreditch
+AMS,Zuidas,4.8739,52.3375,6.5,22,,,https://roboride.cc/airports/ams/to/zuidas
+AMS,Amsterdam Centraal,4.9003,52.3791,9.7,20,,,https://roboride.cc/airports/ams/to/amsterdam-centraal
+JFK,"Williamsburg, Brooklyn",-73.9571,40.7081,13.4,28,,,https://roboride.cc/airports/jfk/to/williamsburg-brooklyn
+JFK,Downtown Brooklyn,-73.9903,40.6928,14.9,31,,,https://roboride.cc/airports/jfk/to/downtown-brooklyn
+JFK,Wall Street,-74.009,40.7074,16.6,35,,,https://roboride.cc/airports/jfk/to/wall-street
+JFK,Times Square,-73.9855,40.758,17.3,36,,,https://roboride.cc/airports/jfk/to/times-square
+JFK,Penn Station,-73.9935,40.7506,17.4,36,,,https://roboride.cc/airports/jfk/to/penn-station
+JFK,Jersey City (Exchange Place),-74.0329,40.7163,18.3,38,,,https://roboride.cc/airports/jfk/to/jersey-city-exchange-place
+JFK,MetLife Stadium,-74.0745,40.8135,25,52,,,https://roboride.cc/airports/jfk/to/metlife-stadium
+HND,Shibuya,139.7016,35.6595,11.2,24,,,https://roboride.cc/airports/hnd/to/shibuya
+HND,Tokyo Station,139.7671,35.6812,11.7,25,,,https://roboride.cc/airports/hnd/to/tokyo-station
+SIN,Marina Bay,103.8607,1.2834,13.6,29,,,https://roboride.cc/airports/sin/to/marina-bay
