@@ -1,0 +1,65 @@
+{
+  "name": "roboride-global-robotaxi-airport-transfers-2026",
+  "title": "Global Robotaxi Service Areas, Airport Curbside Pickup Rules, and Airport Transfer Prices (December 2026)",
+  "description": "Open CC BY 4.0 dataset compiled by Roboride.cc covering 45 global cities (22 live commercial robotaxi markets), 55 major airports (8 with active autonomous pickup, 31 with sourced pre-booked private airport-transfer sedan fares), and 77 verified 2026 airport ground-transport and robotaxi guides.",
+  "version": "2026.12.13",
+  "homepage": "https://roboride.cc/data",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "keywords": [
+    "robotaxi",
+    "autonomous-vehicles",
+    "waymo",
+    "tesla-robotaxi",
+    "zoox",
+    "apollo-go",
+    "weride",
+    "airport-transfers",
+    "travel",
+    "mobility",
+    "open-data",
+    "ground-transport"
+  ],
+  "contributors": [
+    {
+      "title": "Roboride.cc",
+      "path": "https://roboride.cc",
+      "role": "author"
+    }
+  ],
+  "resources": [
+    {
+      "name": "robotaxi-cities-2026",
+      "path": "robotaxi-cities-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Global commercial and testing robotaxi cities with operator list, driverless mode, invite-code status, freeway status, airport codes, and verification dates."
+    },
+    {
+      "name": "robotaxi-airports-transfers-2026",
+      "path": "robotaxi-airports-transfers-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Major global airports with robotaxi pickup eligibility, exact terminal/curb/AirTrain pickup locations, and sourced pre-booked airport transfer sedan prices."
+    },
+    {
+      "name": "robotaxi-coverage-2026",
+      "path": "robotaxi-coverage-2026.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "Full structured JSON snapshot of Roboride.cc coverage records."
+    },
+    {
+      "name": "airport-transfer-guides-2026",
+      "path": "airport-transfer-guides-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Structured index of verified 2026 airport ground-transport, taxi, transit, and robotaxi guides."
+    }
+  ]
+}
