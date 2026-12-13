@@ -1,0 +1,46 @@
+city_slug,city_name,region,country_code,status,operators,driverless_modes,waymo_invite_open,freeway_active_now,airport_codes,verified_on,canonical_url
+phoenix,Phoenix,Arizona,US,live,waymo;may-mobility,fully-driverless;waitlist-driverless,,false,PHX,2026-12-11,https://roboride.cc/cities/phoenix
+san-francisco,San Francisco Bay Area,California,US,live,waymo;zoox;tesla-robotaxi,fully-driverless;waitlist-driverless;supervised-safety-driver,true,true,SFO;SJC;OAK,2026-12-11,https://roboride.cc/cities/san-francisco
+los-angeles,Los Angeles,California,US,live,waymo,fully-driverless,true,false,LAX;BUR;LGB;SNA,2026-12-09,https://roboride.cc/cities/los-angeles
+austin,Austin,Texas,US,live,tesla-robotaxi;waymo,fully-driverless,,true,AUS,2026-12-11,https://roboride.cc/cities/austin
+las-vegas,Las Vegas,Nevada,US,live,zoox;waymo;motional,fully-driverless,false,false,LAS,2026-12-11,https://roboride.cc/cities/las-vegas
+miami,Miami,Florida,US,live,waymo;tesla-robotaxi,fully-driverless,true,true,MIA;FLL,2026-12-09,https://roboride.cc/cities/miami
+atlanta,Atlanta,Georgia,US,live,waymo;may-mobility,fully-driverless;waitlist-driverless,,false,ATL,2026-12-09,https://roboride.cc/cities/atlanta
+dallas,Dallas,Texas,US,live,waymo;tesla-robotaxi;avride,fully-driverless;supervised-safety-driver,true,true,DFW;DAL,2026-12-11,https://roboride.cc/cities/dallas
+houston,Houston,Texas,US,live,waymo;tesla-robotaxi,fully-driverless,true,true,IAH;HOU,2026-12-09,https://roboride.cc/cities/houston
+san-antonio,San Antonio,Texas,US,live,waymo;tesla-robotaxi,fully-driverless,true,true,SAT,2026-12-09,https://roboride.cc/cities/san-antonio
+san-diego,San Diego,California,US,live,waymo,fully-driverless,true,false,SAN,2026-12-09,https://roboride.cc/cities/san-diego
+orlando,Orlando,Florida,US,live,waymo;tesla-robotaxi,fully-driverless,true,true,MCO,2026-12-09,https://roboride.cc/cities/orlando
+tampa,Tampa,Florida,US,live,waymo;tesla-robotaxi,fully-driverless,true,true,TPA,2026-12-09,https://roboride.cc/cities/tampa
+nashville,Nashville,Tennessee,US,live,waymo,fully-driverless,true,false,BNA,2026-12-09,https://roboride.cc/cities/nashville
+denver,Denver,Colorado,US,live,waymo,fully-driverless,false,false,DEN,2026-12-11,https://roboride.cc/cities/denver
+honolulu,Honolulu,Hawaii,US,none,,,,false,HNL,2026-12-12,https://roboride.cc/cities/honolulu
+wuhan,Wuhan,Hubei,CN,live,apollo-go,fully-driverless,,true,WUH,2026-12-12,https://roboride.cc/cities/wuhan
+beijing,Beijing,Beijing Municipality,CN,live,apollo-go;pony-ai,fully-driverless,,true,,2026-12-09,https://roboride.cc/cities/beijing
+shanghai,Shanghai,Shanghai Municipality,CN,live,pony-ai;apollo-go,fully-driverless,,false,,2026-12-09,https://roboride.cc/cities/shanghai
+shenzhen,Shenzhen,Guangdong,CN,live,apollo-go;pony-ai,fully-driverless,,false,,2026-12-09,https://roboride.cc/cities/shenzhen
+guangzhou,Guangzhou,Guangdong,CN,live,weride;pony-ai,fully-driverless,,true,,2026-12-09,https://roboride.cc/cities/guangzhou
+abu-dhabi,Abu Dhabi,Abu Dhabi Emirate,AE,live,weride;apollo-go,fully-driverless,,true,AUH,2026-12-12,https://roboride.cc/cities/abu-dhabi
+dubai,Dubai,Dubai Emirate,AE,live,apollo-go;apollo-go;weride,fully-driverless,,false,DXB,2026-12-12,https://roboride.cc/cities/dubai
+london,London,Greater London,GB,limited,wayve,supervised-safety-driver,,false,LHR,2026-12-09,https://roboride.cc/cities/london
+tokyo,Tokyo,Kanto,JP,upcoming,,,,false,HND;NRT,2026-12-12,https://roboride.cc/cities/tokyo
+amsterdam,Amsterdam,North Holland,NL,none,,,,false,AMS,2026-12-09,https://roboride.cc/cities/amsterdam
+new-york,New York City,New York,US,none,,,,false,JFK;LGA;EWR,2026-12-11,https://roboride.cc/cities/new-york
+paris,Paris,Île-de-France,FR,none,,,,false,CDG;ORY,2026-12-12,https://roboride.cc/cities/paris
+rome,Rome,Lazio,IT,none,,,,false,FCO;CIA,2026-12-12,https://roboride.cc/cities/rome
+madrid,Madrid,Community of Madrid,ES,none,,,,false,MAD,2026-12-12,https://roboride.cc/cities/madrid
+singapore,Singapore,Singapore,SG,upcoming,,,,false,SIN,2026-12-12,https://roboride.cc/cities/singapore
+washington-dc,"Washington, D.C.",District of Columbia,US,upcoming,,,,false,DCA;IAD,2026-12-11,https://roboride.cc/cities/washington-dc
+philadelphia,Philadelphia,Pennsylvania,US,upcoming,,,,false,PHL,2026-12-12,https://roboride.cc/cities/philadelphia
+new-orleans,New Orleans,Louisiana,US,upcoming,,,,false,MSY,2026-12-12,https://roboride.cc/cities/new-orleans
+baltimore,Baltimore,Maryland,US,upcoming,,,,false,BWI,2026-12-12,https://roboride.cc/cities/baltimore
+pittsburgh,Pittsburgh,Pennsylvania,US,upcoming,,,,false,PIT,2026-12-12,https://roboride.cc/cities/pittsburgh
+minneapolis,Minneapolis,Minnesota,US,upcoming,,,,false,MSP,2026-12-12,https://roboride.cc/cities/minneapolis
+portland,Portland,Oregon,US,upcoming,,,,false,PDX,2026-12-12,https://roboride.cc/cities/portland
+st-louis,St. Louis,Missouri,US,upcoming,,,,false,STL,2026-12-12,https://roboride.cc/cities/st-louis
+charlotte,Charlotte,North Carolina,US,upcoming,,,,false,CLT,2026-12-12,https://roboride.cc/cities/charlotte
+detroit,Detroit,Michigan,US,upcoming,,,,false,DTW,2026-12-12,https://roboride.cc/cities/detroit
+sacramento,Sacramento,California,US,upcoming,,,,false,SMF,2026-12-12,https://roboride.cc/cities/sacramento
+seattle,Seattle,Washington,US,upcoming,,,,false,SEA,2026-12-12,https://roboride.cc/cities/seattle
+chicago,Chicago,Illinois,US,upcoming,,,,false,ORD,2026-12-11,https://roboride.cc/cities/chicago
+boston,Boston,Massachusetts,US,upcoming,,,,false,BOS,2026-12-11,https://roboride.cc/cities/boston
