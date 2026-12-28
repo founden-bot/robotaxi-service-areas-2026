@@ -1,0 +1,3095 @@
+{
+  "name": "Roboride.cc Global Robotaxi Service Areas & Airport Access Dataset",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "attribution": "Roboride.cc (https://roboride.cc/data)",
+  "updated_on": "2026-12-27",
+  "freeway_pauses": {
+    "waymo": {
+      "since": "2026-11-17",
+      "words": "Waymo has paused freeway rides in every market since November 2026, after California's DMV restricted its freeway driving on 11 November, so trips run on city streets until it resumes (no date given)."
+    },
+    "tesla-robotaxi": {
+      "since": "2026-12-16",
+      "words": "Since 16 December 2026 Tesla's driverless cars have kept off roads posted at 45 mph or more, riders report, after a Cybercab hit a barrier in Round Rock. Some trips inside the area cannot be booked, others take longer, and Tesla has not said when it ends.",
+      "rideNote": "For now it keeps off roads of 45 mph and more, so the app may not offer this trip.",
+      "driverlessOnly": true
+    }
+  },
+  "counts": {
+    "cities": 63,
+    "airports": 73,
+    "autonomous_operators": 10
+  },
+  "cities": [
+    {
+      "slug": "phoenix",
+      "name": "Phoenix",
+      "region": "Arizona",
+      "country": "United States",
+      "country_code": "US",
+      "status": "live",
+      "verified_on": "2026-12-11",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "PHX"
+      ],
+      "zones": [
+        {
+          "operator": "waymo",
+          "zone_name": "Waymo Metro Phoenix & Sky Harbor",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 356,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": true,
+          "verified_on": "2026-12-23"
+        },
+        {
+          "operator": "may-mobility",
+          "zone_name": "May Mobility Sun City West",
+          "status": "live",
+          "driverless_mode": "waitlist-driverless",
+          "area_sq_mi": null,
+          "hours": null,
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-09"
+        }
+      ],
+      "url": "https://roboride.cc/cities/phoenix"
+    },
+    {
+      "slug": "san-francisco",
+      "name": "San Francisco Bay Area",
+      "region": "California",
+      "country": "United States",
+      "country_code": "US",
+      "status": "live",
+      "verified_on": "2026-12-11",
+      "waymo_invite_open": true,
+      "waymo_invite_since": "2024-06-25",
+      "airports": [
+        "SFO",
+        "SJC",
+        "OAK"
+      ],
+      "zones": [
+        {
+          "operator": "waymo",
+          "zone_name": "Waymo SF, Peninsula & Silicon Valley",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 343,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": true,
+          "verified_on": "2026-12-23"
+        },
+        {
+          "operator": "zoox",
+          "zone_name": "Zoox San Francisco Explorers Zone",
+          "status": "limited",
+          "driverless_mode": "waitlist-driverless",
+          "area_sq_mi": null,
+          "hours": "7am to 2am",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-27"
+        },
+        {
+          "operator": "tesla-robotaxi",
+          "zone_name": "Tesla Bay Area (Safety Driver)",
+          "status": "limited",
+          "driverless_mode": "supervised-safety-driver",
+          "area_sq_mi": 1098,
+          "hours": "6am to 2am",
+          "freeway_active_now": true,
+          "airport_support": false,
+          "verified_on": "2026-12-23"
+        }
+      ],
+      "url": "https://roboride.cc/cities/san-francisco"
+    },
+    {
+      "slug": "los-angeles",
+      "name": "Los Angeles",
+      "region": "California",
+      "country": "United States",
+      "country_code": "US",
+      "status": "live",
+      "verified_on": "2026-12-09",
+      "waymo_invite_open": true,
+      "waymo_invite_since": "2024-11-12",
+      "airports": [
+        "LAX",
+        "BUR",
+        "LGB",
+        "SNA"
+      ],
+      "zones": [
+        {
+          "operator": "waymo",
+          "zone_name": "Waymo Greater Los Angeles",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 213,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-23"
+        }
+      ],
+      "url": "https://roboride.cc/cities/los-angeles"
+    },
+    {
+      "slug": "austin",
+      "name": "Austin",
+      "region": "Texas",
+      "country": "United States",
+      "country_code": "US",
+      "status": "live",
+      "verified_on": "2026-12-11",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "AUS"
+      ],
+      "zones": [
+        {
+          "operator": "tesla-robotaxi",
+          "zone_name": "Tesla Robotaxi Greater Austin",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 689,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-23"
+        },
+        {
+          "operator": "waymo",
+          "zone_name": "Waymo on Uber Central Austin",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 151,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-23"
+        }
+      ],
+      "url": "https://roboride.cc/cities/austin"
+    },
+    {
+      "slug": "las-vegas",
+      "name": "Las Vegas",
+      "region": "Nevada",
+      "country": "United States",
+      "country_code": "US",
+      "status": "live",
+      "verified_on": "2026-12-11",
+      "waymo_invite_open": false,
+      "waymo_invite_since": "2026-09-14",
+      "airports": [
+        "LAS"
+      ],
+      "zones": [
+        {
+          "operator": "zoox",
+          "zone_name": "Zoox Las Vegas Strip, Downtown & LAS",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 38,
+          "hours": "6am to 3am",
+          "freeway_active_now": false,
+          "airport_support": true,
+          "verified_on": "2026-12-11"
+        },
+        {
+          "operator": "waymo",
+          "zone_name": "Waymo Las Vegas & Harry Reid Airport",
+          "status": "limited",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 47,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": true,
+          "verified_on": "2026-12-23"
+        },
+        {
+          "operator": "motional",
+          "zone_name": "Motional Driverless on Uber",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 20,
+          "hours": null,
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-11"
+        }
+      ],
+      "url": "https://roboride.cc/cities/las-vegas"
+    },
+    {
+      "slug": "miami",
+      "name": "Miami",
+      "region": "Florida",
+      "country": "United States",
+      "country_code": "US",
+      "status": "live",
+      "verified_on": "2026-12-09",
+      "waymo_invite_open": true,
+      "waymo_invite_since": "2026-04-15",
+      "airports": [
+        "MIA",
+        "FLL"
+      ],
+      "zones": [
+        {
+          "operator": "waymo",
+          "zone_name": "Waymo Miami: Miami Beach to West Miami",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 213,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-23"
+        },
+        {
+          "operator": "tesla-robotaxi",
+          "zone_name": "Tesla Robotaxi Miami: Doral to Miami Beach",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 125,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-23"
+        }
+      ],
+      "url": "https://roboride.cc/cities/miami"
+    },
+    {
+      "slug": "atlanta",
+      "name": "Atlanta",
+      "region": "Georgia",
+      "country": "United States",
+      "country_code": "US",
+      "status": "live",
+      "verified_on": "2026-12-09",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "ATL"
+      ],
+      "zones": [
+        {
+          "operator": "waymo",
+          "zone_name": "Waymo on Uber Central Atlanta",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 112,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-23"
+        },
+        {
+          "operator": "may-mobility",
+          "zone_name": "May Mobility on Lyft Midtown",
+          "status": "live",
+          "driverless_mode": "waitlist-driverless",
+          "area_sq_mi": null,
+          "hours": null,
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-09"
+        }
+      ],
+      "url": "https://roboride.cc/cities/atlanta"
+    },
+    {
+      "slug": "dallas",
+      "name": "Dallas",
+      "region": "Texas",
+      "country": "United States",
+      "country_code": "US",
+      "status": "live",
+      "verified_on": "2026-12-11",
+      "waymo_invite_open": true,
+      "waymo_invite_since": "2026-08-04",
+      "airports": [
+        "DFW",
+        "DAL"
+      ],
+      "zones": [
+        {
+          "operator": "waymo",
+          "zone_name": "Waymo Dallas Metro",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 88,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-23"
+        },
+        {
+          "operator": "tesla-robotaxi",
+          "zone_name": "Tesla Robotaxi Dallas",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 150,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-23"
+        },
+        {
+          "operator": "tesla-robotaxi",
+          "zone_name": "Tesla Robotaxi Fort Worth",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 143,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-23"
+        },
+        {
+          "operator": "avride",
+          "zone_name": "Avride on Uber Central Dallas",
+          "status": "live",
+          "driverless_mode": "supervised-safety-driver",
+          "area_sq_mi": null,
+          "hours": null,
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-09"
+        }
+      ],
+      "url": "https://roboride.cc/cities/dallas"
+    },
+    {
+      "slug": "houston",
+      "name": "Houston",
+      "region": "Texas",
+      "country": "United States",
+      "country_code": "US",
+      "status": "live",
+      "verified_on": "2026-12-09",
+      "waymo_invite_open": true,
+      "waymo_invite_since": "2026-08-20",
+      "airports": [
+        "IAH",
+        "HOU"
+      ],
+      "zones": [
+        {
+          "operator": "waymo",
+          "zone_name": "Waymo Central Houston",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 69,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-23"
+        },
+        {
+          "operator": "tesla-robotaxi",
+          "zone_name": "Tesla Robotaxi Houston",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 254,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-23"
+        }
+      ],
+      "url": "https://roboride.cc/cities/houston"
+    },
+    {
+      "slug": "san-antonio",
+      "name": "San Antonio",
+      "region": "Texas",
+      "country": "United States",
+      "country_code": "US",
+      "status": "live",
+      "verified_on": "2026-12-09",
+      "waymo_invite_open": true,
+      "waymo_invite_since": "2026-10-14",
+      "airports": [
+        "SAT"
+      ],
+      "zones": [
+        {
+          "operator": "waymo",
+          "zone_name": "Waymo San Antonio & SAT Airport",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 59,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": true,
+          "verified_on": "2026-12-23"
+        },
+        {
+          "operator": "tesla-robotaxi",
+          "zone_name": "Tesla Robotaxi San Antonio",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 274,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-23"
+        }
+      ],
+      "url": "https://roboride.cc/cities/san-antonio"
+    },
+    {
+      "slug": "san-diego",
+      "name": "San Diego",
+      "region": "California",
+      "country": "United States",
+      "country_code": "US",
+      "status": "live",
+      "verified_on": "2026-12-09",
+      "waymo_invite_open": true,
+      "waymo_invite_since": "2026-10-14",
+      "airports": [
+        "SAN"
+      ],
+      "zones": [
+        {
+          "operator": "waymo",
+          "zone_name": "Waymo San Diego Coastal & Central",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 85,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-23"
+        }
+      ],
+      "url": "https://roboride.cc/cities/san-diego"
+    },
+    {
+      "slug": "orlando",
+      "name": "Orlando",
+      "region": "Florida",
+      "country": "United States",
+      "country_code": "US",
+      "status": "live",
+      "verified_on": "2026-12-09",
+      "waymo_invite_open": true,
+      "waymo_invite_since": "2026-04-15",
+      "airports": [
+        "MCO"
+      ],
+      "zones": [
+        {
+          "operator": "waymo",
+          "zone_name": "Waymo Orlando: Downtown, I-Drive & Universal",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 170,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-23"
+        },
+        {
+          "operator": "tesla-robotaxi",
+          "zone_name": "Tesla Robotaxi Orlando: east of downtown",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 26,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-23"
+        }
+      ],
+      "url": "https://roboride.cc/cities/orlando"
+    },
+    {
+      "slug": "tampa",
+      "name": "Tampa",
+      "region": "Florida",
+      "country": "United States",
+      "country_code": "US",
+      "status": "live",
+      "verified_on": "2026-12-09",
+      "waymo_invite_open": true,
+      "waymo_invite_since": "2026-10-14",
+      "airports": [
+        "TPA"
+      ],
+      "zones": [
+        {
+          "operator": "waymo",
+          "zone_name": "Waymo Tampa: Ballast Point to Uptown",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 88,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-23"
+        },
+        {
+          "operator": "tesla-robotaxi",
+          "zone_name": "Tesla Robotaxi Tampa: north and west of downtown",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 24,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-23"
+        }
+      ],
+      "url": "https://roboride.cc/cities/tampa"
+    },
+    {
+      "slug": "nashville",
+      "name": "Nashville",
+      "region": "Tennessee",
+      "country": "United States",
+      "country_code": "US",
+      "status": "live",
+      "verified_on": "2026-12-09",
+      "waymo_invite_open": true,
+      "waymo_invite_since": "2026-06-25",
+      "airports": [
+        "BNA"
+      ],
+      "zones": [
+        {
+          "operator": "waymo",
+          "zone_name": "Waymo Central Nashville",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 76,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": true,
+          "verified_on": "2026-12-23"
+        }
+      ],
+      "url": "https://roboride.cc/cities/nashville"
+    },
+    {
+      "slug": "denver",
+      "name": "Denver",
+      "region": "Colorado",
+      "country": "United States",
+      "country_code": "US",
+      "status": "live",
+      "verified_on": "2026-12-11",
+      "waymo_invite_open": false,
+      "waymo_invite_since": "2026-09-01",
+      "airports": [
+        "DEN"
+      ],
+      "zones": [
+        {
+          "operator": "waymo",
+          "zone_name": "Waymo Denver",
+          "status": "limited",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": 59,
+          "hours": "24/7",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-23"
+        }
+      ],
+      "url": "https://roboride.cc/cities/denver"
+    },
+    {
+      "slug": "honolulu",
+      "name": "Honolulu",
+      "region": "Hawaii",
+      "country": "United States",
+      "country_code": "US",
+      "status": "none",
+      "verified_on": "2026-12-12",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "HNL"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/honolulu"
+    },
+    {
+      "slug": "wuhan",
+      "name": "Wuhan",
+      "region": "Hubei",
+      "country": "China",
+      "country_code": "CN",
+      "status": "live",
+      "verified_on": "2026-12-12",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "WUH"
+      ],
+      "zones": [
+        {
+          "operator": "apollo-go",
+          "zone_name": "Apollo Go Greater Wuhan & WUH Airport",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": null,
+          "hours": null,
+          "freeway_active_now": true,
+          "airport_support": true,
+          "verified_on": "2026-12-12"
+        }
+      ],
+      "url": "https://roboride.cc/cities/wuhan"
+    },
+    {
+      "slug": "beijing",
+      "name": "Beijing",
+      "region": "Beijing Municipality",
+      "country": "China",
+      "country_code": "CN",
+      "status": "live",
+      "verified_on": "2026-12-09",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [],
+      "zones": [
+        {
+          "operator": "apollo-go",
+          "zone_name": "Apollo Go Beijing Yizhuang & Daxing",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": null,
+          "hours": null,
+          "freeway_active_now": true,
+          "airport_support": true,
+          "verified_on": "2026-12-09"
+        },
+        {
+          "operator": "pony-ai",
+          "zone_name": "Pony.ai Beijing Yizhuang",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": null,
+          "hours": null,
+          "freeway_active_now": true,
+          "airport_support": true,
+          "verified_on": "2026-12-09"
+        }
+      ],
+      "url": "https://roboride.cc/cities/beijing"
+    },
+    {
+      "slug": "shanghai",
+      "name": "Shanghai",
+      "region": "Shanghai Municipality",
+      "country": "China",
+      "country_code": "CN",
+      "status": "live",
+      "verified_on": "2026-12-09",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [],
+      "zones": [
+        {
+          "operator": "pony-ai",
+          "zone_name": "Pony.ai Pudong & Jinqiao",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": null,
+          "hours": null,
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-09"
+        },
+        {
+          "operator": "apollo-go",
+          "zone_name": "Apollo Go Jiading",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": null,
+          "hours": null,
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-09"
+        }
+      ],
+      "url": "https://roboride.cc/cities/shanghai"
+    },
+    {
+      "slug": "shenzhen",
+      "name": "Shenzhen",
+      "region": "Guangdong",
+      "country": "China",
+      "country_code": "CN",
+      "status": "live",
+      "verified_on": "2026-12-09",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [],
+      "zones": [
+        {
+          "operator": "apollo-go",
+          "zone_name": "Apollo Go Nanshan & Qianhai",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": null,
+          "hours": null,
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-09"
+        },
+        {
+          "operator": "pony-ai",
+          "zone_name": "Pony.ai Qianhai & Bao'an",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": null,
+          "hours": null,
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-09"
+        }
+      ],
+      "url": "https://roboride.cc/cities/shenzhen"
+    },
+    {
+      "slug": "guangzhou",
+      "name": "Guangzhou",
+      "region": "Guangdong",
+      "country": "China",
+      "country_code": "CN",
+      "status": "live",
+      "verified_on": "2026-12-09",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [],
+      "zones": [
+        {
+          "operator": "weride",
+          "zone_name": "WeRide Guangzhou Huangpu",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": null,
+          "hours": null,
+          "freeway_active_now": true,
+          "airport_support": true,
+          "verified_on": "2026-12-09"
+        },
+        {
+          "operator": "pony-ai",
+          "zone_name": "Pony.ai Guangzhou Nansha",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": null,
+          "hours": null,
+          "freeway_active_now": true,
+          "airport_support": false,
+          "verified_on": "2026-12-09"
+        }
+      ],
+      "url": "https://roboride.cc/cities/guangzhou"
+    },
+    {
+      "slug": "abu-dhabi",
+      "name": "Abu Dhabi",
+      "region": "Abu Dhabi Emirate",
+      "country": "United Arab Emirates",
+      "country_code": "AE",
+      "status": "live",
+      "verified_on": "2026-12-12",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "AUH"
+      ],
+      "zones": [
+        {
+          "operator": "weride",
+          "zone_name": "WeRide on Uber (Yas, Saadiyat, Al Reem & Al Maryah)",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": null,
+          "hours": null,
+          "freeway_active_now": true,
+          "airport_support": false,
+          "verified_on": "2026-12-09"
+        },
+        {
+          "operator": "apollo-go",
+          "zone_name": "Apollo Go with AutoGo: Yas Island",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": null,
+          "hours": null,
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-12"
+        }
+      ],
+      "url": "https://roboride.cc/cities/abu-dhabi"
+    },
+    {
+      "slug": "dubai",
+      "name": "Dubai",
+      "region": "Dubai Emirate",
+      "country": "United Arab Emirates",
+      "country_code": "AE",
+      "status": "live",
+      "verified_on": "2026-12-12",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "DXB"
+      ],
+      "zones": [
+        {
+          "operator": "apollo-go",
+          "zone_name": "Apollo Go: Umm Suqeim & Jumeirah",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": null,
+          "hours": "7am to 11pm",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-12"
+        },
+        {
+          "operator": "apollo-go",
+          "zone_name": "Apollo Go: Al Quoz, Al Barsha, Dubai Hills & JLT",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": null,
+          "hours": "7am to 11pm",
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-12"
+        },
+        {
+          "operator": "weride",
+          "zone_name": "WeRide on Uber: Umm Suqeim & Jumeirah",
+          "status": "live",
+          "driverless_mode": "fully-driverless",
+          "area_sq_mi": null,
+          "hours": null,
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-12"
+        }
+      ],
+      "url": "https://roboride.cc/cities/dubai"
+    },
+    {
+      "slug": "london",
+      "name": "London",
+      "region": "Greater London",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "status": "limited",
+      "verified_on": "2026-12-26",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "LHR"
+      ],
+      "zones": [
+        {
+          "operator": "wayve",
+          "zone_name": "Wayve on Uber: anywhere in London apart from airports (supervised)",
+          "status": "limited",
+          "driverless_mode": "supervised-safety-driver",
+          "area_sq_mi": null,
+          "hours": null,
+          "freeway_active_now": false,
+          "airport_support": false,
+          "verified_on": "2026-12-26"
+        }
+      ],
+      "url": "https://roboride.cc/cities/london"
+    },
+    {
+      "slug": "tokyo",
+      "name": "Tokyo",
+      "region": "Kanto",
+      "country": "Japan",
+      "country_code": "JP",
+      "status": "upcoming",
+      "verified_on": "2026-12-12",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "HND",
+        "NRT"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/tokyo"
+    },
+    {
+      "slug": "amsterdam",
+      "name": "Amsterdam",
+      "region": "North Holland",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "status": "none",
+      "verified_on": "2026-12-09",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "AMS"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/amsterdam"
+    },
+    {
+      "slug": "new-york",
+      "name": "New York City",
+      "region": "New York",
+      "country": "United States",
+      "country_code": "US",
+      "status": "none",
+      "verified_on": "2026-12-22",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "JFK",
+        "LGA",
+        "EWR"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/new-york"
+    },
+    {
+      "slug": "paris",
+      "name": "Paris",
+      "region": "Île-de-France",
+      "country": "France",
+      "country_code": "FR",
+      "status": "none",
+      "verified_on": "2026-12-12",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "CDG",
+        "ORY"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/paris"
+    },
+    {
+      "slug": "rome",
+      "name": "Rome",
+      "region": "Lazio",
+      "country": "Italy",
+      "country_code": "IT",
+      "status": "none",
+      "verified_on": "2026-12-12",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "FCO",
+        "CIA"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/rome"
+    },
+    {
+      "slug": "madrid",
+      "name": "Madrid",
+      "region": "Community of Madrid",
+      "country": "Spain",
+      "country_code": "ES",
+      "status": "upcoming",
+      "verified_on": "2026-12-22",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "MAD"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/madrid"
+    },
+    {
+      "slug": "singapore",
+      "name": "Singapore",
+      "region": "Singapore",
+      "country": "Singapore",
+      "country_code": "SG",
+      "status": "upcoming",
+      "verified_on": "2026-12-26",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "SIN"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/singapore"
+    },
+    {
+      "slug": "washington-dc",
+      "name": "Washington, D.C.",
+      "region": "District of Columbia",
+      "country": "United States",
+      "country_code": "US",
+      "status": "upcoming",
+      "verified_on": "2026-12-11",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "DCA",
+        "IAD"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/washington-dc"
+    },
+    {
+      "slug": "philadelphia",
+      "name": "Philadelphia",
+      "region": "Pennsylvania",
+      "country": "United States",
+      "country_code": "US",
+      "status": "upcoming",
+      "verified_on": "2026-12-24",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "PHL"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/philadelphia"
+    },
+    {
+      "slug": "new-orleans",
+      "name": "New Orleans",
+      "region": "Louisiana",
+      "country": "United States",
+      "country_code": "US",
+      "status": "upcoming",
+      "verified_on": "2026-12-12",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "MSY"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/new-orleans"
+    },
+    {
+      "slug": "baltimore",
+      "name": "Baltimore",
+      "region": "Maryland",
+      "country": "United States",
+      "country_code": "US",
+      "status": "upcoming",
+      "verified_on": "2026-12-12",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "BWI"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/baltimore"
+    },
+    {
+      "slug": "pittsburgh",
+      "name": "Pittsburgh",
+      "region": "Pennsylvania",
+      "country": "United States",
+      "country_code": "US",
+      "status": "upcoming",
+      "verified_on": "2026-12-12",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "PIT"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/pittsburgh"
+    },
+    {
+      "slug": "minneapolis",
+      "name": "Minneapolis",
+      "region": "Minnesota",
+      "country": "United States",
+      "country_code": "US",
+      "status": "upcoming",
+      "verified_on": "2026-12-12",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "MSP"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/minneapolis"
+    },
+    {
+      "slug": "portland",
+      "name": "Portland",
+      "region": "Oregon",
+      "country": "United States",
+      "country_code": "US",
+      "status": "upcoming",
+      "verified_on": "2026-12-12",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "PDX"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/portland"
+    },
+    {
+      "slug": "st-louis",
+      "name": "St. Louis",
+      "region": "Missouri",
+      "country": "United States",
+      "country_code": "US",
+      "status": "upcoming",
+      "verified_on": "2026-12-12",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "STL"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/st-louis"
+    },
+    {
+      "slug": "charlotte",
+      "name": "Charlotte",
+      "region": "North Carolina",
+      "country": "United States",
+      "country_code": "US",
+      "status": "upcoming",
+      "verified_on": "2026-12-12",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "CLT"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/charlotte"
+    },
+    {
+      "slug": "detroit",
+      "name": "Detroit",
+      "region": "Michigan",
+      "country": "United States",
+      "country_code": "US",
+      "status": "upcoming",
+      "verified_on": "2026-12-12",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "DTW"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/detroit"
+    },
+    {
+      "slug": "sacramento",
+      "name": "Sacramento",
+      "region": "California",
+      "country": "United States",
+      "country_code": "US",
+      "status": "upcoming",
+      "verified_on": "2026-12-12",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "SMF"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/sacramento"
+    },
+    {
+      "slug": "seattle",
+      "name": "Seattle",
+      "region": "Washington",
+      "country": "United States",
+      "country_code": "US",
+      "status": "upcoming",
+      "verified_on": "2026-12-12",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "SEA"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/seattle"
+    },
+    {
+      "slug": "chicago",
+      "name": "Chicago",
+      "region": "Illinois",
+      "country": "United States",
+      "country_code": "US",
+      "status": "upcoming",
+      "verified_on": "2026-12-22",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "ORD"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/chicago"
+    },
+    {
+      "slug": "boston",
+      "name": "Boston",
+      "region": "Massachusetts",
+      "country": "United States",
+      "country_code": "US",
+      "status": "upcoming",
+      "verified_on": "2026-12-22",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "BOS"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/boston"
+    },
+    {
+      "slug": "geneva",
+      "name": "Geneva",
+      "region": "Geneva",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "status": "none",
+      "verified_on": "2026-12-16",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "GVA"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/geneva"
+    },
+    {
+      "slug": "zurich",
+      "name": "Zurich",
+      "region": "Zurich",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "status": "none",
+      "verified_on": "2026-12-16",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "ZRH"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/zurich"
+    },
+    {
+      "slug": "innsbruck",
+      "name": "Innsbruck",
+      "region": "Tyrol",
+      "country": "Austria",
+      "country_code": "AT",
+      "status": "none",
+      "verified_on": "2026-12-16",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "INN"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/innsbruck"
+    },
+    {
+      "slug": "salzburg",
+      "name": "Salzburg",
+      "region": "Salzburg",
+      "country": "Austria",
+      "country_code": "AT",
+      "status": "none",
+      "verified_on": "2026-12-16",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "SZG"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/salzburg"
+    },
+    {
+      "slug": "lyon",
+      "name": "Lyon",
+      "region": "Auvergne-Rhône-Alpes",
+      "country": "France",
+      "country_code": "FR",
+      "status": "none",
+      "verified_on": "2026-12-16",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "LYS"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/lyon"
+    },
+    {
+      "slug": "turin",
+      "name": "Turin",
+      "region": "Piedmont",
+      "country": "Italy",
+      "country_code": "IT",
+      "status": "none",
+      "verified_on": "2026-12-16",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "TRN"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/turin"
+    },
+    {
+      "slug": "grenoble",
+      "name": "Grenoble",
+      "region": "Auvergne-Rhône-Alpes",
+      "country": "France",
+      "country_code": "FR",
+      "status": "none",
+      "verified_on": "2026-12-16",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "GNB"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/grenoble"
+    },
+    {
+      "slug": "chambery",
+      "name": "Chambéry",
+      "region": "Savoie",
+      "country": "France",
+      "country_code": "FR",
+      "status": "none",
+      "verified_on": "2026-12-16",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "CMF"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/chambery"
+    },
+    {
+      "slug": "munich",
+      "name": "Munich",
+      "region": "Bavaria",
+      "country": "Germany",
+      "country_code": "DE",
+      "status": "upcoming",
+      "verified_on": "2026-12-22",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "MUC"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/munich"
+    },
+    {
+      "slug": "milan",
+      "name": "Milan",
+      "region": "Lombardy",
+      "country": "Italy",
+      "country_code": "IT",
+      "status": "none",
+      "verified_on": "2026-12-16",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "MXP"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/milan"
+    },
+    {
+      "slug": "venice",
+      "name": "Venice",
+      "region": "Veneto",
+      "country": "Italy",
+      "country_code": "IT",
+      "status": "none",
+      "verified_on": "2026-12-16",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "VCE"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/venice"
+    },
+    {
+      "slug": "verona",
+      "name": "Verona",
+      "region": "Veneto",
+      "country": "Italy",
+      "country_code": "IT",
+      "status": "none",
+      "verified_on": "2026-12-16",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "VRN"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/verona"
+    },
+    {
+      "slug": "barcelona",
+      "name": "Barcelona",
+      "region": "Catalonia",
+      "country": "Spain",
+      "country_code": "ES",
+      "status": "none",
+      "verified_on": "2026-12-16",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "BCN"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/barcelona"
+    },
+    {
+      "slug": "vancouver",
+      "name": "Vancouver",
+      "region": "British Columbia",
+      "country": "Canada",
+      "country_code": "CA",
+      "status": "none",
+      "verified_on": "2026-12-16",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "YVR"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/vancouver"
+    },
+    {
+      "slug": "salt-lake-city",
+      "name": "Salt Lake City",
+      "region": "Utah",
+      "country": "United States",
+      "country_code": "US",
+      "status": "none",
+      "verified_on": "2026-12-16",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "SLC"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/salt-lake-city"
+    },
+    {
+      "slug": "vail",
+      "name": "Vail",
+      "region": "Colorado",
+      "country": "United States",
+      "country_code": "US",
+      "status": "none",
+      "verified_on": "2026-12-16",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "EGE"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/vail"
+    },
+    {
+      "slug": "jackson-hole",
+      "name": "Jackson",
+      "region": "Wyoming",
+      "country": "United States",
+      "country_code": "US",
+      "status": "none",
+      "verified_on": "2026-12-16",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "JAC"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/jackson-hole"
+    },
+    {
+      "slug": "reno",
+      "name": "Reno",
+      "region": "Nevada",
+      "country": "United States",
+      "country_code": "US",
+      "status": "none",
+      "verified_on": "2026-12-16",
+      "waymo_invite_open": null,
+      "waymo_invite_since": null,
+      "airports": [
+        "RNO"
+      ],
+      "zones": [],
+      "url": "https://roboride.cc/cities/reno"
+    }
+  ],
+  "airports": [
+    {
+      "code": "PHX",
+      "slug": "phx",
+      "name": "Phoenix Sky Harbor International Airport",
+      "city_slug": "phoenix",
+      "city_name": "Phoenix",
+      "country_code": "US",
+      "robotaxi_status": "curbside-live",
+      "active_operators": [
+        "waymo"
+      ],
+      "pickup_location": "Meet Waymo at the Level 1 outer curb by south door 8 at Terminals 3 and 4, or at the 24th Street or 44th Street PHX Sky Train station",
+      "transfer_fare": null,
+      "verified_on": "2026-12-27",
+      "source": "support.google.com",
+      "url": "https://roboride.cc/airports/phx"
+    },
+    {
+      "code": "LAS",
+      "slug": "las",
+      "name": "Harry Reid International Airport",
+      "city_slug": "las-vegas",
+      "city_name": "Las Vegas",
+      "country_code": "US",
+      "robotaxi_status": "curbside-live",
+      "active_operators": [
+        "zoox",
+        "waymo"
+      ],
+      "pickup_location": "Check the Zoox app for your pickup spot at Terminal 1 or 3. Existing Las Vegas Waymo riders can meet their car on Level 0 across from Terminal 1 or at the Terminal 3 arrivals outer curb",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the Strip",
+        "price": 33,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/las-vegas/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-27",
+      "source": "support.google.com",
+      "url": "https://roboride.cc/airports/las"
+    },
+    {
+      "code": "SJC",
+      "slug": "sjc",
+      "name": "San Jose Mineta International Airport",
+      "city_slug": "san-francisco",
+      "city_name": "San Francisco Bay Area",
+      "country_code": "US",
+      "robotaxi_status": "curbside-live",
+      "active_operators": [
+        "waymo"
+      ],
+      "pickup_location": "Meet Waymo at Stop 9 at Terminal A or Stop 7 on the Ground Transportation Island by the Terminal B Rental Car Center. Both terminals allow drop-offs at the Departures curb",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "downtown",
+        "price": 71,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/san-jose-ca/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-27",
+      "source": "support.google.com",
+      "url": "https://roboride.cc/airports/sjc"
+    },
+    {
+      "code": "SFO",
+      "slug": "sfo",
+      "name": "San Francisco International Airport",
+      "city_slug": "san-francisco",
+      "city_name": "San Francisco Bay Area",
+      "country_code": "US",
+      "robotaxi_status": "sky-train-or-offsite",
+      "active_operators": [
+        "waymo"
+      ],
+      "pickup_location": "If Waymo offers you a ride, meet it at International Terminal Courtyard G on Level 1 or take AirTrain to the Grand Hyatt valet (about 10 minutes) or the Rental Car Center (about 15 minutes)",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 64,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/san-francisco/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-27",
+      "source": "support.google.com",
+      "url": "https://roboride.cc/airports/sfo"
+    },
+    {
+      "code": "BNA",
+      "slug": "bna",
+      "name": "Nashville International Airport",
+      "city_slug": "nashville",
+      "city_name": "Nashville",
+      "country_code": "US",
+      "robotaxi_status": "curbside-live",
+      "active_operators": [
+        "waymo"
+      ],
+      "pickup_location": "If the Waymo app offers airport service, use the ride-app area of Terminal Garage 2 at the Ground Transportation Center on Level 1 for pickups and drop-offs",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "minivan",
+        "seats": 6,
+        "to": "the city center",
+        "price": 110,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/nashville/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-27",
+      "source": "support.google.com",
+      "url": "https://roboride.cc/airports/bna"
+    },
+    {
+      "code": "SAT",
+      "slug": "sat",
+      "name": "San Antonio International Airport",
+      "city_slug": "san-antonio",
+      "city_name": "San Antonio",
+      "country_code": "US",
+      "robotaxi_status": "curbside-live",
+      "active_operators": [
+        "waymo"
+      ],
+      "pickup_location": "Waymo picks up and drops off at Terminals A and B. Use the Departures curb or the Arrivals outer curb near Rideshare Zone 2",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 95,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/san-antonio/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-27",
+      "source": "support.google.com",
+      "url": "https://roboride.cc/airports/sat"
+    },
+    {
+      "code": "LAX",
+      "slug": "lax",
+      "name": "Los Angeles International Airport",
+      "city_slug": "los-angeles",
+      "city_name": "Los Angeles",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at the LAX terminals. Guides point Waymo riders to the LAX/Metro Transit Center and the LAX-it area outside the terminal loop",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 75,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/los-angeles/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-11",
+      "source": "support.google.com",
+      "url": "https://roboride.cc/airports/lax"
+    },
+    {
+      "code": "OAK",
+      "slug": "oak",
+      "name": "Oakland San Francisco Bay Airport",
+      "city_slug": "san-francisco",
+      "city_name": "San Francisco Bay Area",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at OAK: Uber, Lyft and Wingz pick up at the 3rd curb, sections 3C2 to 3C9",
+      "transfer_fare": null,
+      "verified_on": "2026-12-11",
+      "source": "support.google.com",
+      "url": "https://roboride.cc/airports/oak"
+    },
+    {
+      "code": "SAN",
+      "slug": "san",
+      "name": "San Diego International Airport",
+      "city_slug": "san-diego",
+      "city_name": "San Diego",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at SAN: rideshare and pre-booked transfers use the Terminal 1 and Terminal 2 curbs",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 72,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/san-diego/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-11",
+      "source": "waymo.com",
+      "url": "https://roboride.cc/airports/san"
+    },
+    {
+      "code": "AUS",
+      "slug": "aus",
+      "name": "Austin-Bergstrom International Airport",
+      "city_slug": "austin",
+      "city_name": "Austin",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at AUS: Uber does not offer Waymo on airport trips, and Tesla lists no airport pickups",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 98,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/austin/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-27",
+      "source": "support.google.com",
+      "url": "https://roboride.cc/airports/aus"
+    },
+    {
+      "code": "ATL",
+      "slug": "atl",
+      "name": "Hartsfield-Jackson Atlanta International Airport",
+      "city_slug": "atlanta",
+      "city_name": "Atlanta",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at ATL: Uber does not offer Waymo on airport trips",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "downtown",
+        "price": 67,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/atlanta/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-11",
+      "source": "dockduty.com",
+      "url": "https://roboride.cc/airports/atl"
+    },
+    {
+      "code": "MIA",
+      "slug": "mia",
+      "name": "Miami International Airport",
+      "city_slug": "miami",
+      "city_name": "Miami",
+      "country_code": "US",
+      "robotaxi_status": "testing",
+      "active_operators": [],
+      "pickup_location": "No public robotaxi pickup at MIA: Waymo tests with employees only",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 103,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/miami/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-11",
+      "source": "dockduty.com",
+      "url": "https://roboride.cc/airports/mia"
+    },
+    {
+      "code": "IAH",
+      "slug": "iah",
+      "name": "George Bush Intercontinental Airport",
+      "city_slug": "houston",
+      "city_name": "Houston",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at IAH",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 94,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/houston/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-11",
+      "source": "dockduty.com",
+      "url": "https://roboride.cc/airports/iah"
+    },
+    {
+      "code": "HOU",
+      "slug": "hou",
+      "name": "William P. Hobby Airport",
+      "city_slug": "houston",
+      "city_name": "Houston",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at Hobby (HOU)",
+      "transfer_fare": null,
+      "verified_on": "2026-12-11",
+      "source": "dockduty.com",
+      "url": "https://roboride.cc/airports/hou"
+    },
+    {
+      "code": "DFW",
+      "slug": "dfw",
+      "name": "Dallas/Fort Worth International Airport",
+      "city_slug": "dallas",
+      "city_name": "Dallas",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at DFW",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 60,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/dallas/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-11",
+      "source": "dockduty.com",
+      "url": "https://roboride.cc/airports/dfw"
+    },
+    {
+      "code": "DAL",
+      "slug": "dal",
+      "name": "Dallas Love Field",
+      "city_slug": "dallas",
+      "city_name": "Dallas",
+      "country_code": "US",
+      "robotaxi_status": "testing",
+      "active_operators": [],
+      "pickup_location": "Waymo is testing at the Love Field terminals; no public pickups yet",
+      "transfer_fare": null,
+      "verified_on": "2026-12-11",
+      "source": "techcrunch.com",
+      "url": "https://roboride.cc/airports/dal"
+    },
+    {
+      "code": "MCO",
+      "slug": "mco",
+      "name": "Orlando International Airport",
+      "city_slug": "orlando",
+      "city_name": "Orlando",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at MCO",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 4,
+        "to": "the city center",
+        "price": 65,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/orlando/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-11",
+      "source": "dockduty.com",
+      "url": "https://roboride.cc/airports/mco"
+    },
+    {
+      "code": "TPA",
+      "slug": "tpa",
+      "name": "Tampa International Airport",
+      "city_slug": "tampa",
+      "city_name": "Tampa",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at TPA",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "downtown",
+        "price": 69,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/tampa/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-11",
+      "source": "waymo.com",
+      "url": "https://roboride.cc/airports/tpa"
+    },
+    {
+      "code": "DEN",
+      "slug": "den",
+      "name": "Denver International Airport",
+      "city_slug": "denver",
+      "city_name": "Denver",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at DEN: Waymo's Denver area does not reach the airport",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 4,
+        "to": "the city center",
+        "price": 88,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/denver/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-11",
+      "source": "support.google.com",
+      "url": "https://roboride.cc/airports/den"
+    },
+    {
+      "code": "ORD",
+      "slug": "ord",
+      "name": "Chicago O'Hare International Airport",
+      "city_slug": "chicago",
+      "city_name": "Chicago",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at O'Hare (ORD): pre-booked transfers, taxis, and rideshare use the designated Terminal 1–3 and Terminal 5 ground transport zones",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 90,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/chicago/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-11",
+      "source": "waymo.com",
+      "url": "https://roboride.cc/airports/ord"
+    },
+    {
+      "code": "BOS",
+      "slug": "bos",
+      "name": "Boston Logan International Airport",
+      "city_slug": "boston",
+      "city_name": "Boston",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at Boston Logan (BOS): taxis, pre-booked cars, and rideshare use Central Parking and Terminal E curbside zones",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 94,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/boston/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-11",
+      "source": "waymo.com",
+      "url": "https://roboride.cc/airports/bos"
+    },
+    {
+      "code": "BUR",
+      "slug": "bur",
+      "name": "Hollywood Burbank Airport",
+      "city_slug": "los-angeles",
+      "city_name": "Los Angeles",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at BUR. Uber and Lyft pick up at the rideshare plaza in front of the new terminal's main entrance; taxis on the ground floor of the parking structure",
+      "transfer_fare": null,
+      "verified_on": "2026-12-12",
+      "source": "support.google.com",
+      "url": "https://roboride.cc/airports/bur"
+    },
+    {
+      "code": "LGB",
+      "slug": "lgb",
+      "name": "Long Beach Airport",
+      "city_slug": "los-angeles",
+      "city_name": "Los Angeles",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at LGB: Long Beach is outside Waymo's Los Angeles area",
+      "transfer_fare": null,
+      "verified_on": "2026-12-12",
+      "source": "support.google.com",
+      "url": "https://roboride.cc/airports/lgb"
+    },
+    {
+      "code": "SNA",
+      "slug": "sna",
+      "name": "John Wayne Airport, Orange County",
+      "city_slug": "los-angeles",
+      "city_name": "Los Angeles",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at SNA: Waymo carries no riders in Orange County",
+      "transfer_fare": null,
+      "verified_on": "2026-12-12",
+      "source": "support.google.com",
+      "url": "https://roboride.cc/airports/sna"
+    },
+    {
+      "code": "FLL",
+      "slug": "fll",
+      "name": "Fort Lauderdale-Hollywood International Airport",
+      "city_slug": "miami",
+      "city_name": "Miami",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at FLL: Waymo's and Tesla's Miami areas stay in Miami-Dade",
+      "transfer_fare": null,
+      "verified_on": "2026-12-12",
+      "source": "support.google.com",
+      "url": "https://roboride.cc/airports/fll"
+    },
+    {
+      "code": "SEA",
+      "slug": "sea",
+      "name": "Seattle-Tacoma International Airport",
+      "city_slug": "seattle",
+      "city_name": "Seattle",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at SEA: no robotaxi carries public riders in Seattle",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 75,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/seattle/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-12",
+      "source": "support.google.com",
+      "url": "https://roboride.cc/airports/sea"
+    },
+    {
+      "code": "DCA",
+      "slug": "dca",
+      "name": "Ronald Reagan Washington National Airport",
+      "city_slug": "washington-dc",
+      "city_name": "Washington, D.C.",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at DCA: no robotaxi carries public riders in the Washington area",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "downtown",
+        "price": 72,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/washington/reagan-airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-12",
+      "source": "support.google.com",
+      "url": "https://roboride.cc/airports/dca"
+    },
+    {
+      "code": "IAD",
+      "slug": "iad",
+      "name": "Washington Dulles International Airport",
+      "city_slug": "washington-dc",
+      "city_name": "Washington, D.C.",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at IAD: no robotaxi carries public riders in the Washington area",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 110,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/washington/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-12",
+      "source": "support.google.com",
+      "url": "https://roboride.cc/airports/iad"
+    },
+    {
+      "code": "LGA",
+      "slug": "lga",
+      "name": "LaGuardia Airport",
+      "city_slug": "new-york",
+      "city_name": "New York",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi at LGA: none runs anywhere in New York City",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "Manhattan",
+        "price": 112,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/new-york/laguardia-airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-12",
+      "source": "nyc.gov",
+      "url": "https://roboride.cc/airports/lga"
+    },
+    {
+      "code": "EWR",
+      "slug": "ewr",
+      "name": "Newark Liberty International Airport",
+      "city_slug": "new-york",
+      "city_name": "New York",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi at EWR: no robotaxi carries public riders in the New York area",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "Manhattan",
+        "price": 98,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/new-york/newark-airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-12",
+      "source": "support.google.com",
+      "url": "https://roboride.cc/airports/ewr"
+    },
+    {
+      "code": "AUH",
+      "slug": "auh",
+      "name": "Zayed International Airport (Abu Dhabi)",
+      "city_slug": "abu-dhabi",
+      "city_name": "Abu Dhabi",
+      "country_code": "AE",
+      "robotaxi_status": "testing",
+      "active_operators": [],
+      "pickup_location": "No confirmed driverless pickup at AUH: WeRide's robotaxis on Uber have run highway routes to and from the airport with a safety specialist on board",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 35,
+        "currency": "EUR",
+        "source_page": "welcomepickups.com/abu-dhabi/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-12",
+      "source": "uber.com",
+      "url": "https://roboride.cc/airports/auh"
+    },
+    {
+      "code": "DXB",
+      "slug": "dxb",
+      "name": "Dubai International Airport",
+      "city_slug": "dubai",
+      "city_name": "Dubai",
+      "country_code": "AE",
+      "robotaxi_status": "not-available",
+      "active_operators": [
+        "apollo-go",
+        "weride"
+      ],
+      "pickup_location": "No robotaxi at DXB: take a taxi or the Metro, then ride Apollo Go in its app or on Uber inside Jumeirah, Umm Suqeim, Al Quoz, Al Barsha, Dubai Hills or JLT",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 4,
+        "to": "the city center",
+        "price": 25,
+        "currency": "EUR",
+        "source_page": "welcomepickups.com/dubai/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-12",
+      "source": "mediaoffice.ae",
+      "url": "https://roboride.cc/airports/dxb"
+    },
+    {
+      "code": "WUH",
+      "slug": "wuh",
+      "name": "Wuhan Tianhe International Airport",
+      "city_slug": "wuhan",
+      "city_name": "Wuhan",
+      "country_code": "CN",
+      "robotaxi_status": "curbside-live",
+      "active_operators": [
+        "apollo-go"
+      ],
+      "pickup_location": "Reserve in Apollo Go or Baidu Maps and check the app for the airport pickup point. Some Apollo Go cars carry a safety operator",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 4,
+        "to": "the city center",
+        "price": 29,
+        "currency": "EUR",
+        "source_page": "welcomepickups.com/wuhan/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-12",
+      "source": "just-auto.com",
+      "url": "https://roboride.cc/airports/wuh"
+    },
+    {
+      "code": "LHR",
+      "slug": "lhr",
+      "name": "London Heathrow Airport",
+      "city_slug": "london",
+      "city_name": "London",
+      "country_code": "GB",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at Heathrow: Wayve's cars on Uber go anywhere in London apart from airports",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 63,
+        "currency": "GBP",
+        "source_page": "welcomepickups.com/london/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-09",
+      "source": "wayve.ai",
+      "url": "https://roboride.cc/airports/lhr"
+    },
+    {
+      "code": "AMS",
+      "slug": "ams",
+      "name": "Amsterdam Airport Schiphol",
+      "city_slug": "amsterdam",
+      "city_name": "Amsterdam",
+      "country_code": "NL",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No commercial robotaxi service in the Netherlands yet",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 4,
+        "to": "the city center",
+        "price": 52,
+        "currency": "EUR",
+        "source_page": "welcomepickups.com/amsterdam/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-09",
+      "source": "rdw.nl",
+      "url": "https://roboride.cc/airports/ams"
+    },
+    {
+      "code": "CDG",
+      "slug": "cdg",
+      "name": "Paris Charles de Gaulle Airport",
+      "city_slug": "paris",
+      "city_name": "Paris",
+      "country_code": "FR",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in France yet: official taxis wait at the signed ranks outside each terminal, at a flat fare to Paris",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 4,
+        "to": "the city center",
+        "price": 73,
+        "currency": "EUR",
+        "source_page": "welcomepickups.com/paris/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-16",
+      "source": "service-public.gouv.fr",
+      "url": "https://roboride.cc/airports/cdg"
+    },
+    {
+      "code": "ORY",
+      "slug": "ory",
+      "name": "Paris Orly Airport",
+      "city_slug": "paris",
+      "city_name": "Paris",
+      "country_code": "FR",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in France yet: official taxis wait at the signed ranks, at a flat fare to Paris",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 4,
+        "to": "the city center",
+        "price": 55,
+        "currency": "EUR",
+        "source_page": "welcomepickups.com/paris/orly-airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-16",
+      "source": "service-public.gouv.fr",
+      "url": "https://roboride.cc/airports/ory"
+    },
+    {
+      "code": "FCO",
+      "slug": "fco",
+      "name": "Rome Fiumicino Airport (Leonardo da Vinci)",
+      "city_slug": "rome",
+      "city_name": "Rome",
+      "country_code": "IT",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in Italy: white licensed taxis wait at the Arrivals level of Terminals 1 and 3, at a fixed fare to central Rome",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 70,
+        "currency": "EUR",
+        "source_page": "welcomepickups.com/rome/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-16",
+      "source": "adr.it",
+      "url": "https://roboride.cc/airports/fco"
+    },
+    {
+      "code": "CIA",
+      "slug": "cia",
+      "name": "Rome Ciampino Airport",
+      "city_slug": "rome",
+      "city_name": "Rome",
+      "country_code": "IT",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in Italy: licensed taxis wait at the Arrivals terminal, at a fixed fare to central Rome",
+      "transfer_fare": null,
+      "verified_on": "2026-12-12",
+      "source": "adr.it",
+      "url": "https://roboride.cc/airports/cia"
+    },
+    {
+      "code": "NRT",
+      "slug": "nrt",
+      "name": "Narita International Airport",
+      "city_slug": "tokyo",
+      "city_name": "Tokyo",
+      "country_code": "JP",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in Japan yet: fixed-fare taxis leave from stand No. 15 at Terminal 1, No. 28 and No. 31-A at Terminal 2, and Terminal 3's taxi stand",
+      "transfer_fare": null,
+      "verified_on": "2026-12-12",
+      "source": "narita-airport.jp",
+      "url": "https://roboride.cc/airports/nrt"
+    },
+    {
+      "code": "MAD",
+      "slug": "mad",
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "city_slug": "madrid",
+      "city_name": "Madrid",
+      "country_code": "ES",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in Spain: white taxis with a red stripe wait at the ranks outside Arrivals (floor 0) of each terminal; Uber, Bolt and Cabify meet riders in car parks P1, P2 and P4",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 4,
+        "to": "the city center",
+        "price": 40,
+        "currency": "EUR",
+        "source_page": "welcomepickups.com/madrid/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-12",
+      "source": "aena.es",
+      "url": "https://roboride.cc/airports/mad"
+    },
+    {
+      "code": "HNL",
+      "slug": "hnl",
+      "name": "Daniel K. Inouye International Airport",
+      "city_slug": "honolulu",
+      "city_name": "Honolulu",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in Hawaii: taxis wait on the center median in front of baggage claim, where dispatchers in yellow shirts assign them; Uber and Lyft use the airport's marked ride app pickup zones",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "Waikiki Beach",
+        "price": 38,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/honolulu/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-12",
+      "source": "airports.hawaii.gov",
+      "url": "https://roboride.cc/airports/hnl"
+    },
+    {
+      "code": "PHL",
+      "slug": "phl",
+      "name": "Philadelphia International Airport",
+      "city_slug": "philadelphia",
+      "city_name": "Philadelphia",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at PHL: taxis wait at Zone 5 on the Commercial Roadway, ride apps pick up at Zone 7 outside each baggage claim, and limousines and vans at Zone 6",
+      "transfer_fare": null,
+      "verified_on": "2026-12-12",
+      "source": "phl.org",
+      "url": "https://roboride.cc/airports/phl"
+    },
+    {
+      "code": "MSY",
+      "slug": "msy",
+      "name": "Louis Armstrong New Orleans International Airport",
+      "city_slug": "new-orleans",
+      "city_name": "New Orleans",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at MSY: taxis load on the Arrivals Curb outside Level 1 Baggage Claim Door 7, and Uber and Lyft pick up on the middle curb outside baggage claim",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "downtown",
+        "price": 79,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/new-orleans/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-12",
+      "source": "flymsy.com",
+      "url": "https://roboride.cc/airports/msy"
+    },
+    {
+      "code": "BWI",
+      "slug": "bwi",
+      "name": "Baltimore/Washington International Thurgood Marshall Airport",
+      "city_slug": "baltimore",
+      "city_name": "Baltimore",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at BWI: taxis wait on the Arrivals (lower) level outside Doors 5 and 13, and Uber and Lyft pick up on the outer curb of the Departures (upper) level between Doors 5 and 12",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 89,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/baltimore/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-12",
+      "source": "bwiairport.com",
+      "url": "https://roboride.cc/airports/bwi"
+    },
+    {
+      "code": "PIT",
+      "slug": "pit",
+      "name": "Pittsburgh International Airport",
+      "city_slug": "pittsburgh",
+      "city_name": "Pittsburgh",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at PIT: Uber and Lyft pick up across the road from Door 7 on the Ground Level, and the 28X Airport Flyer bus stops outside Door 9",
+      "transfer_fare": null,
+      "verified_on": "2026-12-12",
+      "source": "flypittsburgh.com",
+      "url": "https://roboride.cc/airports/pit"
+    },
+    {
+      "code": "MSP",
+      "slug": "msp",
+      "name": "Minneapolis-St. Paul International Airport",
+      "city_slug": "minneapolis",
+      "city_name": "Minneapolis",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at MSP: at Terminal 1 taxis start one level up from the Tram Level and ride apps pick up in the Ground Transportation Center on Level 1 of the Green/Gold ramps; at Terminal 2 taxis use the Ground Transport Center in the Purple Ramp and ride apps its second level",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 110,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/minneapolis/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-12",
+      "source": "mspairport.com",
+      "url": "https://roboride.cc/airports/msp"
+    },
+    {
+      "code": "PDX",
+      "slug": "pdx",
+      "name": "Portland International Airport",
+      "city_slug": "portland",
+      "city_name": "Portland",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at PDX: taxis and ride apps (Uber, Lyft, Wingz) pick up in the Transportation Plaza on Level 1 of the short-term parking garage, and the MAX Red Line leaves from the south end of the terminal",
+      "transfer_fare": null,
+      "verified_on": "2026-12-12",
+      "source": "flypdx.com",
+      "url": "https://roboride.cc/airports/pdx"
+    },
+    {
+      "code": "STL",
+      "slug": "stl",
+      "name": "St. Louis Lambert International Airport",
+      "city_slug": "st-louis",
+      "city_name": "St. Louis",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at STL: taxis wait at Terminal 1 through Door 14 on the garage's Yellow Level and at Terminal 2 across from Door 12 in the garage; Uber and Lyft pick up at Terminal 1 Door 6 (Departure Level) and Terminal 2 Door 12 (Arrivals Level)",
+      "transfer_fare": null,
+      "verified_on": "2026-12-12",
+      "source": "flystl.com",
+      "url": "https://roboride.cc/airports/stl"
+    },
+    {
+      "code": "CLT",
+      "slug": "clt",
+      "name": "Charlotte Douglas International Airport",
+      "city_slug": "charlotte",
+      "city_name": "Charlotte",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at CLT: taxis wait on the outer curb of the Arrivals/Baggage Claim level in Zone 1, and ride apps pick up on the Departures/Ticketing level (upper level, inner lanes, Zones 1 to 3)",
+      "transfer_fare": null,
+      "verified_on": "2026-12-12",
+      "source": "cltairport.com",
+      "url": "https://roboride.cc/airports/clt"
+    },
+    {
+      "code": "DTW",
+      "slug": "dtw",
+      "name": "Detroit Metropolitan Wayne County Airport",
+      "city_slug": "detroit",
+      "city_name": "Detroit",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at DTW: taxis dispatch from the Ground Transportation Center on Level 4 at both terminals, and ride apps meet in the Big Blue Deck, Level 1 (Evans) or the McNamara Parking Garage, Level 4",
+      "transfer_fare": null,
+      "verified_on": "2026-12-12",
+      "source": "metroairport.com",
+      "url": "https://roboride.cc/airports/dtw"
+    },
+    {
+      "code": "SMF",
+      "slug": "smf",
+      "name": "Sacramento International Airport",
+      "city_slug": "sacramento",
+      "city_name": "Sacramento",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi pickup at SMF: taxis wait in the ground transportation area next to baggage claim, ride apps pick up at each terminal's marked ride share area, and SacRT's Route 142 stops at Terminals A and B",
+      "transfer_fare": null,
+      "verified_on": "2026-12-12",
+      "source": "flysmf.gov",
+      "url": "https://roboride.cc/airports/smf"
+    },
+    {
+      "code": "JFK",
+      "slug": "jfk",
+      "name": "John F. Kennedy International Airport",
+      "city_slug": "new-york",
+      "city_name": "New York City",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi at JFK: none runs anywhere in New York City",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": null,
+        "price": 99,
+        "currency": "USD",
+        "source_page": "welcomepickups.com/new-york/jfk-airport-transfer",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-11",
+      "source": "nyc.gov",
+      "url": "https://roboride.cc/airports/jfk"
+    },
+    {
+      "code": "HND",
+      "slug": "hnd",
+      "name": "Tokyo Haneda Airport",
+      "city_slug": "tokyo",
+      "city_name": "Tokyo",
+      "country_code": "JP",
+      "robotaxi_status": "testing",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in Tokyo yet; GO and Uber taxis use the app taxi stands (T1 near Exit 7 and T2 near Exit 2 on the 2nd floor, T3 on P5 floor 8)",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 4,
+        "to": "the city center",
+        "price": 87,
+        "currency": "EUR",
+        "source_page": "welcomepickups.com/tokyo/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-12",
+      "source": "waymo.com",
+      "url": "https://roboride.cc/airports/hnd"
+    },
+    {
+      "code": "SIN",
+      "slug": "sin",
+      "name": "Singapore Changi Airport",
+      "city_slug": "singapore",
+      "city_name": "Singapore",
+      "country_code": "SG",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi at Changi: taxis wait at the Arrival taxi stands of Terminals 1 to 4, and Grab and other ride-hailing cars at the Arrival and Ride-Hailing pick-up points",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 35,
+        "currency": "EUR",
+        "source_page": "welcomepickups.com/singapore/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-12",
+      "source": "changiairport.com",
+      "url": "https://roboride.cc/airports/sin"
+    },
+    {
+      "code": "GVA",
+      "slug": "gva",
+      "name": "Geneva Airport",
+      "city_slug": "geneva",
+      "city_name": "Geneva",
+      "country_code": "CH",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in Switzerland or France yet: a pre-booked transfer driver meets you in Arrivals, and taxis wait outside the terminal",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 59,
+        "currency": "EUR",
+        "source_page": "welcomepickups.com/geneva/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-16",
+      "source": "kiwitaxi.com",
+      "url": "https://roboride.cc/airports/gva"
+    },
+    {
+      "code": "ZRH",
+      "slug": "zrh",
+      "name": "Zurich Airport",
+      "city_slug": "zurich",
+      "city_name": "Zurich",
+      "country_code": "CH",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi at Zurich Airport yet: a pre-booked transfer driver meets you in Arrivals, and taxis wait outside the terminal",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 73,
+        "currency": "EUR",
+        "source_page": "welcomepickups.com/zurich/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-16",
+      "source": "kiwitaxi.com",
+      "url": "https://roboride.cc/airports/zrh"
+    },
+    {
+      "code": "INN",
+      "slug": "inn",
+      "name": "Innsbruck Airport",
+      "city_slug": "innsbruck",
+      "city_name": "Innsbruck",
+      "country_code": "AT",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in Austria: a pre-booked transfer driver meets you in Arrivals, and taxis wait outside the terminal",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 36,
+        "currency": "EUR",
+        "source_page": "welcomepickups.com/innsbruck/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-16",
+      "source": "kiwitaxi.com",
+      "url": "https://roboride.cc/airports/inn"
+    },
+    {
+      "code": "SZG",
+      "slug": "szg",
+      "name": "Salzburg Airport W. A. Mozart",
+      "city_slug": "salzburg",
+      "city_name": "Salzburg",
+      "country_code": "AT",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in Austria: a pre-booked transfer driver meets you in Arrivals, and taxis wait outside the terminal",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 42,
+        "currency": "EUR",
+        "source_page": "welcomepickups.com/salzburg/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-16",
+      "source": "kiwitaxi.com",
+      "url": "https://roboride.cc/airports/szg"
+    },
+    {
+      "code": "LYS",
+      "slug": "lys",
+      "name": "Lyon-Saint Exupéry Airport",
+      "city_slug": "lyon",
+      "city_name": "Lyon",
+      "country_code": "FR",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in France: a pre-booked transfer driver meets you in Arrivals, and taxis wait outside the terminal",
+      "transfer_fare": null,
+      "verified_on": "2026-12-16",
+      "source": "kiwitaxi.com",
+      "url": "https://roboride.cc/airports/lys"
+    },
+    {
+      "code": "TRN",
+      "slug": "trn",
+      "name": "Turin Airport",
+      "city_slug": "turin",
+      "city_name": "Turin",
+      "country_code": "IT",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in Italy: a pre-booked transfer driver meets you in Arrivals, and taxis wait outside the terminal",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 55,
+        "currency": "EUR",
+        "source_page": "welcomepickups.com/turin/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-16",
+      "source": "kiwitaxi.com",
+      "url": "https://roboride.cc/airports/trn"
+    },
+    {
+      "code": "GNB",
+      "slug": "gnb",
+      "name": "Grenoble Alpes Isère Airport",
+      "city_slug": "grenoble",
+      "city_name": "Grenoble",
+      "country_code": "FR",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in France: a pre-booked transfer driver meets you in Arrivals",
+      "transfer_fare": null,
+      "verified_on": "2026-12-16",
+      "source": "kiwitaxi.com",
+      "url": "https://roboride.cc/airports/gnb"
+    },
+    {
+      "code": "CMF",
+      "slug": "cmf",
+      "name": "Chambéry Savoie Mont Blanc Airport",
+      "city_slug": "chambery",
+      "city_name": "Chambéry",
+      "country_code": "FR",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in France: a pre-booked transfer driver meets you in Arrivals",
+      "transfer_fare": null,
+      "verified_on": "2026-12-16",
+      "source": "kiwitaxi.com",
+      "url": "https://roboride.cc/airports/cmf"
+    },
+    {
+      "code": "MUC",
+      "slug": "muc",
+      "name": "Munich Airport",
+      "city_slug": "munich",
+      "city_name": "Munich",
+      "country_code": "DE",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi picks up at Munich Airport: a pre-booked transfer driver meets you in Arrivals, and taxis wait outside the terminals",
+      "transfer_fare": null,
+      "verified_on": "2026-12-16",
+      "source": "kiwitaxi.com",
+      "url": "https://roboride.cc/airports/muc"
+    },
+    {
+      "code": "MXP",
+      "slug": "mxp",
+      "name": "Milan Malpensa Airport",
+      "city_slug": "milan",
+      "city_name": "Milan",
+      "country_code": "IT",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in Italy: a pre-booked transfer driver meets you in Arrivals, and taxis wait outside the terminals",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 125,
+        "currency": "EUR",
+        "source_page": "welcomepickups.com/milan/malpensa-airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-16",
+      "source": "kiwitaxi.com",
+      "url": "https://roboride.cc/airports/mxp"
+    },
+    {
+      "code": "VCE",
+      "slug": "vce",
+      "name": "Venice Marco Polo Airport",
+      "city_slug": "venice",
+      "city_name": "Venice",
+      "country_code": "IT",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in Italy: a pre-booked transfer driver meets you in Arrivals, and taxis wait outside the terminal",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "Piazzale Roma",
+        "price": 58,
+        "currency": "EUR",
+        "source_page": "welcomepickups.com/venice/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-16",
+      "source": "kiwitaxi.com",
+      "url": "https://roboride.cc/airports/vce"
+    },
+    {
+      "code": "VRN",
+      "slug": "vrn",
+      "name": "Verona Villafranca Airport",
+      "city_slug": "verona",
+      "city_name": "Verona",
+      "country_code": "IT",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in Italy: a pre-booked transfer driver meets you in Arrivals, and taxis wait outside the terminal",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 3,
+        "to": "the city center",
+        "price": 56,
+        "currency": "EUR",
+        "source_page": "welcomepickups.com/verona/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-16",
+      "source": "kiwitaxi.com",
+      "url": "https://roboride.cc/airports/vrn"
+    },
+    {
+      "code": "BCN",
+      "slug": "bcn",
+      "name": "Barcelona-El Prat Airport",
+      "city_slug": "barcelona",
+      "city_name": "Barcelona",
+      "country_code": "ES",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in Spain: a pre-booked transfer driver meets you in Arrivals at Terminal 1 or Terminal 2, and official yellow-and-black taxis wait outside",
+      "transfer_fare": {
+        "provider": "Welcome Pickups",
+        "vehicle": "sedan",
+        "seats": 4,
+        "to": "the city center",
+        "price": 42,
+        "currency": "EUR",
+        "source_page": "welcomepickups.com/barcelona/airport-taxi",
+        "read_on": "2026-12-23"
+      },
+      "verified_on": "2026-12-16",
+      "source": "kiwitaxi.com",
+      "url": "https://roboride.cc/airports/bcn"
+    },
+    {
+      "code": "YVR",
+      "slug": "yvr",
+      "name": "Vancouver International Airport",
+      "city_slug": "vancouver",
+      "city_name": "Vancouver",
+      "country_code": "CA",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi in Canada: a pre-booked Whistler transfer meets you in International or Domestic Arrivals, and SkyTrain Canada Line runs to downtown Vancouver",
+      "transfer_fare": null,
+      "verified_on": "2026-12-16",
+      "source": "kiwitaxi.com",
+      "url": "https://roboride.cc/airports/yvr"
+    },
+    {
+      "code": "SLC",
+      "slug": "slc",
+      "name": "Salt Lake City International Airport",
+      "city_slug": "salt-lake-city",
+      "city_name": "Salt Lake City",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi at SLC: ride apps pick up outside the main terminal on the second curb, and the TRAX Green Line leaves from the ground level on the terminal's east side (door 1A)",
+      "transfer_fare": null,
+      "verified_on": "2026-12-16",
+      "source": "slcairport.com",
+      "url": "https://roboride.cc/airports/slc"
+    },
+    {
+      "code": "EGE",
+      "slug": "ege",
+      "name": "Eagle County Regional Airport",
+      "city_slug": "vail",
+      "city_name": "Vail",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi at EGE (Vail's airport): a private car or shuttle booked for your landing time takes you to Vail, Beaver Creek or Aspen",
+      "transfer_fare": null,
+      "verified_on": "2026-12-16",
+      "source": "viator.com",
+      "url": "https://roboride.cc/airports/ege"
+    },
+    {
+      "code": "JAC",
+      "slug": "jac",
+      "name": "Jackson Hole Airport",
+      "city_slug": "jackson-hole",
+      "city_name": "Jackson",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi at JAC: Uber and Lyft drivers meet riders on the north island in front of the ticketing terminal, under the Ride App Pickup sign",
+      "transfer_fare": null,
+      "verified_on": "2026-12-16",
+      "source": "jacksonholeairport.com",
+      "url": "https://roboride.cc/airports/jac"
+    },
+    {
+      "code": "RNO",
+      "slug": "rno",
+      "name": "Reno-Tahoe International Airport",
+      "city_slug": "reno",
+      "city_name": "Reno",
+      "country_code": "US",
+      "robotaxi_status": "not-available",
+      "active_operators": [],
+      "pickup_location": "No robotaxi at RNO: commercial pickups, Lake Tahoe shuttles among them, are outside baggage claim Door D; ride apps use the rideshare shelter in the ground transportation lot",
+      "transfer_fare": null,
+      "verified_on": "2026-12-16",
+      "source": "renoairport.com",
+      "url": "https://roboride.cc/airports/rno"
+    }
+  ]
+}

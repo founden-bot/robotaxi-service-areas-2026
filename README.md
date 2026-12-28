@@ -1,89 +1,73 @@
-# Global Robotaxi Service Areas, Airport Curbside Pickup Rules & Airport Transfer Prices (December 2026)
+# Robotaxi service areas, ride prices and airport pickup, city by city (December 2026)
 
-**Live interactive map & comparison engine:** [https://roboride.cc](https://roboride.cc)  
-**Live auto-updating open dataset:** [https://roboride.cc/data](https://roboride.cc/data)  
-**Live read-only MCP Server (AI Assistants):** `https://roboride.cc/api/mcp` ([Discovery Card](https://roboride.cc/.well-known/mcp.json) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=roboride))  
-**License:** Creative Commons Attribution 4.0 International (CC BY 4.0)  
-**Snapshot Date:** December 13, 2026
+Where Waymo, Zoox, Tesla Robotaxi, Apollo Go, WeRide and others carry the public, what a ride costs in each US city, and which airports they pick up at. 63 cities and 73 airports, exported on 28 December 2026, each row with the day it was checked.
 
-## Dataset Summary
+Open data under CC BY 4.0, kept by [Roboride.cc](https://roboride.cc). The live files are at [roboride.cc/data](https://roboride.cc/data) and change as the companies do.
 
-This open dataset compiled by **[Roboride.cc](https://roboride.cc)** tracks verified commercial autonomous ride-hailing (robotaxi) operations and airport ground-transport transfer prices across **45 global cities** (22 live commercial robotaxi markets) and **55 major airports** (8 with active autonomous airport pickup; 31 with sourced pre-booked private airport transfer sedan fares), alongside **77 detailed airport & city ground-transport guides**.
+## US cities where you can ride a robotaxi now
 
-Every row is verified directly against primary operator help pages (Waymo, Tesla Robotaxi, Zoox, Apollo Go, WeRide, Verne, May Mobility), official airport authority pickup pages, municipal taxi fare cards, and published partner transfer tariffs.
+| City | Who drives there | 3 miles | 10 miles | Airport pickup | Prices trip by trip |
+|---|---|---|---|---|---|
+| [Phoenix](https://roboride.cc/cities/phoenix) | Waymo, May Mobility (waitlist) | $13 to $17 | $23 to $31 | [PHX](https://roboride.cc/airports/phx) yes | [What a Waymo costs in Phoenix and Scottsdale, against a taxi](https://roboride.cc/blog/waymo-cost-phoenix-scottsdale-price-vs-uber-taxi) |
+| [San Francisco Bay Area](https://roboride.cc/cities/san-francisco) | Waymo, Zoox (waitlist), Tesla Robotaxi (safety driver) | $19 to $26 | $35 to $48 | [SJC](https://roboride.cc/airports/sjc) yes, [SFO](https://roboride.cc/airports/sfo) some riders | [What a Waymo costs in San Francisco, against Uber, Lyft and a taxi](https://roboride.cc/blog/waymo-cost-san-francisco-price-vs-uber-taxi) |
+| [Los Angeles](https://roboride.cc/cities/los-angeles) | Waymo | $15 to $20 | $27 to $36 | [LAX](https://roboride.cc/airports/lax) no | [What a Waymo costs in Los Angeles, against Uber and a taxi](https://roboride.cc/blog/waymo-cost-los-angeles-price-vs-uber) |
+| [Austin](https://roboride.cc/cities/austin) | Tesla Robotaxi, Waymo (in Uber) | $8 to $11 | $19 to $26 | [AUS](https://roboride.cc/airports/aus) no | [Waymo in Austin: how to get one in the Uber app, the map and prices](https://roboride.cc/blog/waymo-austin-how-to-get-uber-map-price) |
+| [Las Vegas](https://roboride.cc/cities/las-vegas) | Zoox, Waymo (some riders), Motional (in Uber) | $21 to $24 | $39 to $46 | [LAS](https://roboride.cc/airports/las) yes | [What a Zoox costs in Las Vegas, against Uber, Lyft, Waymo and a taxi](https://roboride.cc/blog/zoox-cost-las-vegas-price-vs-uber-lyft-waymo-taxi) |
+| [Miami](https://roboride.cc/cities/miami) | Waymo, Tesla Robotaxi | $17 to $24 | $32 to $43 | [MIA](https://roboride.cc/airports/mia) no | [Waymo in Miami: price, map, Miami Beach and the airport, beside Tesla Robotaxi](https://roboride.cc/blog/miami-robotaxi-waymo-tesla-miami-beach-airport-cruise-port) |
+| [Atlanta](https://roboride.cc/cities/atlanta) | Waymo (in Uber), May Mobility (in Lyft, waitlist) | $8 to $11 | $20 to $27 | [ATL](https://roboride.cc/airports/atl) no | [Waymo in Atlanta: how to get one in the Uber app, the map and prices](https://roboride.cc/blog/waymo-atlanta-how-to-get-uber-map-price) |
+| [Dallas](https://roboride.cc/cities/dallas) | Waymo, Tesla Robotaxi, Avride (in Uber, safety driver) | $13 to $17 | $24 to $32 | [DFW](https://roboride.cc/airports/dfw) no | [Waymo in Dallas: where it goes, what it costs against Tesla, and both airports](https://roboride.cc/blog/waymo-dallas-map-price-love-field-dfw) |
+| [Houston](https://roboride.cc/cities/houston) | Waymo, Tesla Robotaxi | $13 to $18 | $24 to $33 | [IAH](https://roboride.cc/airports/iah) no | [Waymo in Houston: the map, prices against Uber, and IAH and Hobby](https://roboride.cc/blog/waymo-houston-map-price-iah-hobby) |
+| [San Antonio](https://roboride.cc/cities/san-antonio) | Waymo, Tesla Robotaxi | $13 to $18 | $24 to $32 | [SAT](https://roboride.cc/airports/sat) yes | [Waymo in San Antonio: the airport, the River Walk, the map and prices](https://roboride.cc/blog/waymo-san-antonio-map-price-airport-river-walk) |
+| [San Diego](https://roboride.cc/cities/san-diego) | Waymo | $13 to $17 | $23 to $31 | [SAN](https://roboride.cc/airports/san) no | [Waymo in San Diego: price, how to ride, and the airport to downtown](https://roboride.cc/blog/waymo-san-diego-how-to-ride-airport-to-downtown) |
+| [Orlando](https://roboride.cc/cities/orlando) | Waymo, Tesla Robotaxi | $10 to $14 | $19 to $26 | [MCO](https://roboride.cc/airports/mco) no | [Waymo in Orlando: where it goes, what it costs, and MCO and Disney without it](https://roboride.cc/blog/waymo-orlando-map-price-disney-airport) |
+| [Tampa](https://roboride.cc/cities/tampa) | Waymo, Tesla Robotaxi | $13 to $17 | $23 to $31 | [TPA](https://roboride.cc/airports/tpa) no | [Waymo in Tampa: the map, trip prices, the cruise port and the airport](https://roboride.cc/blog/waymo-tampa-map-price-airport-cruise-port) |
+| [Nashville](https://roboride.cc/cities/nashville) | Waymo | $13 to $17 | $23 to $31 | [BNA](https://roboride.cc/airports/bna) some riders | [What a Waymo costs in Nashville, against Uber and Lyft, and the BNA airport pickup](https://roboride.cc/blog/waymo-nashville-how-to-ride-lyft-bna-airport) |
+| [Denver](https://roboride.cc/cities/denver) | Waymo (waitlist) | $12 to $16 | $22 to $30 | [DEN](https://roboride.cc/airports/den) no | [What a Waymo costs in Denver, against Uber and Lyft](https://roboride.cc/blog/waymo-cost-denver-price-vs-uber-lyft) |
 
-## Included Files
+Prices are estimates for a Waymo in ordinary traffic, and for a Zoox in Las Vegas, worked out from fares each company, reporters or riders published. How they are made: [Waymo cost calculator](https://roboride.cc/waymo-cost-calculator). Prices rise when many people ride.
 
-1. `robotaxi-cities-2026.csv` — 45 cities with active operators, driverless vs. supervised modes, Waymo invite-code status, freeway eligibility, airport codes, verification dates, and canonical city comparison URLs.
-2. `robotaxi-airports-transfers-2026.csv` — 55 major airports worldwide with robotaxi curb status (`curbside-live`, `sky-train-or-offsite`, `testing`, `not-available`), exact terminal/curb/AirTrain pickup locations, sourced pre-booked sedan transfer prices, and canonical airport page URLs.
-3. `robotaxi-coverage-2026.json` — Complete structured JSON mirror of the live Roboride.cc open-data API.
-4. `airport-transfer-guides-2026.csv` — Index of 77 verified 2026 airport-to-downtown, cruise-port, theme-park, and robotaxi traveler guides on Roboride.cc.
-5. `datapackage.json` & `CITATION.cff` — Frictionless Data Package schema and citation metadata.
+## Cities outside the US
 
-## Airports with Active Autonomous Pickup (December 2026)
+| City | Who drives there | Airport pickup |
+|---|---|---|
+| [Wuhan](https://roboride.cc/cities/wuhan) | Apollo Go | [WUH](https://roboride.cc/airports/wuh) yes |
+| [Beijing](https://roboride.cc/cities/beijing) | Apollo Go, Pony.ai | Check the app |
+| [Shanghai](https://roboride.cc/cities/shanghai) | Pony.ai, Apollo Go | Check the app |
+| [Shenzhen](https://roboride.cc/cities/shenzhen) | Apollo Go, Pony.ai | Check the app |
+| [Guangzhou](https://roboride.cc/cities/guangzhou) | WeRide, Pony.ai | Check the app |
+| [Abu Dhabi](https://roboride.cc/cities/abu-dhabi) | WeRide (in Uber), Apollo Go | [AUH](https://roboride.cc/airports/auh) not confirmed |
+| [Dubai](https://roboride.cc/cities/dubai) | Apollo Go (in Uber), WeRide (in Uber) | [DXB](https://roboride.cc/airports/dxb) no |
+| [London](https://roboride.cc/cities/london) | Wayve (in Uber, safety driver) | [LHR](https://roboride.cc/airports/lhr) no |
 
-| Airport | City | Status | Operators | Pre-Booked Sedan Transfer Benchmark |
-|---|---|---|---|---|
-| [PHX](https://roboride.cc/airports/phx) | Phoenix | curbside-live | waymo | See airport guide |
-| [LAS](https://roboride.cc/airports/las) | Las Vegas | curbside-live | zoox;waymo | USD 33 to the Strip |
-| [SJC](https://roboride.cc/airports/sjc) | San Francisco Bay Area | curbside-live | waymo | USD 71 to downtown |
-| [SFO](https://roboride.cc/airports/sfo) | San Francisco Bay Area | sky-train-or-offsite | waymo | USD 64 to the city center |
-| [BNA](https://roboride.cc/airports/bna) | Nashville | curbside-live | waymo | USD 110 to the city center |
-| [SAT](https://roboride.cc/airports/sat) | San Antonio | curbside-live | waymo | USD 95 to the city center |
-| [DXB](https://roboride.cc/airports/dxb) | Dubai | sky-train-or-offsite | apollo-go;weride | EUR 25 to the city center |
-| [WUH](https://roboride.cc/airports/wuh) | Wuhan | curbside-live | apollo-go | EUR 29 to the city center |
+## Files
 
-## Major Holiday Airports: Robotaxi Status & Sourced Transfer Benchmarks (Sample)
+| File | What is in it |
+|---|---|
+| `data/us-robotaxi-ride-prices.csv` | Estimated fare for 1, 3, 5 and 10 miles in 15 US cities |
+| `data/robotaxi-cities.csv` | 63 cities: status, companies, with or without a safety driver, airports |
+| `data/robotaxi-airports.csv` | 73 airports: robotaxi pickup, the exact pickup place, a booked car's price |
+| `data/robotaxi-coverage.json` | Cities, airports and zones in one file |
+| `data/airport-trips.csv` | Trips from airports with distance and time |
+| `holiday-2026/` | Airport prices for the 2026 holidays, with PDF reports |
 
-| Airport | Airport Name | City | Robotaxi Status | Sourced Sedan Transfer (Welcome Pickups) |
-|---|---|---|---|---|
-| [LAX](https://roboride.cc/airports/lax) | Los Angeles International Airport | Los Angeles | not-available | USD 75 (the city center) |
-| [SAN](https://roboride.cc/airports/san) | San Diego International Airport | San Diego | not-available | USD 72 (the city center) |
-| [AUS](https://roboride.cc/airports/aus) | Austin-Bergstrom International Airport | Austin | not-available | USD 98 (the city center) |
-| [ATL](https://roboride.cc/airports/atl) | Hartsfield-Jackson Atlanta International Airport | Atlanta | not-available | USD 67 (downtown) |
-| [MIA](https://roboride.cc/airports/mia) | Miami International Airport | Miami | testing | USD 103 (the city center) |
-| [IAH](https://roboride.cc/airports/iah) | George Bush Intercontinental Airport | Houston | not-available | USD 94 (the city center) |
-| [DFW](https://roboride.cc/airports/dfw) | Dallas/Fort Worth International Airport | Dallas | not-available | USD 60 (the city center) |
-| [MCO](https://roboride.cc/airports/mco) | Orlando International Airport | Orlando | not-available | USD 65 (the city center) |
-| [DEN](https://roboride.cc/airports/den) | Denver International Airport | Denver | not-available | USD 88 (the city center) |
-| [ORD](https://roboride.cc/airports/ord) | Chicago O'Hare International Airport | Chicago | not-available | USD 90 (the city center) |
-| [BOS](https://roboride.cc/airports/bos) | Boston Logan International Airport | Boston | not-available | USD 94 (the city center) |
-| [SEA](https://roboride.cc/airports/sea) | Seattle-Tacoma International Airport | Seattle | not-available | USD 75 (the city center) |
-| [DCA](https://roboride.cc/airports/dca) | Ronald Reagan Washington National Airport | Washington, D.C. | not-available | USD 72 (downtown) |
-| [IAD](https://roboride.cc/airports/iad) | Washington Dulles International Airport | Washington, D.C. | not-available | USD 110 (the city center) |
-| [LGA](https://roboride.cc/airports/lga) | LaGuardia Airport | New York | not-available | USD 112 (Manhattan) |
-| [EWR](https://roboride.cc/airports/ewr) | Newark Liberty International Airport | New York | not-available | USD 98 (Manhattan) |
-| [AUH](https://roboride.cc/airports/auh) | Zayed International Airport (Abu Dhabi) | Abu Dhabi | testing | EUR 35 (the city center) |
-| [LHR](https://roboride.cc/airports/lhr) | London Heathrow Airport | London | not-available | GBP 63 (the city center) |
-| [AMS](https://roboride.cc/airports/ams) | Amsterdam Airport Schiphol | Amsterdam | not-available | EUR 52 (the city center) |
-| [CDG](https://roboride.cc/airports/cdg) | Paris Charles de Gaulle Airport | Paris | not-available | EUR 69 (the city center) |
+`data/robotaxi-cities-2026.csv` and `data/robotaxi-airports-transfers-2026.csv` are the first edition of 13 December 2026, kept for comparison.
 
-Full airport-by-airport breakdown (all 55 airports, plus transit, flat-rate taxi, rideshare, car rental, and booked private transfer options): [https://roboride.cc/airports](https://roboride.cc/airports)
+## Common questions
 
-## High-Demand Holiday 2026 Traveler Guides
+- [How much does a Waymo cost?](https://roboride.cc/blog/how-much-does-waymo-cost)
+- [Is Waymo cheaper than Uber or Lyft, by city?](https://roboride.cc/blog/is-waymo-cheaper-than-uber-lyft-by-city)
+- [Waymo's map: the service area in every city](https://roboride.cc/blog/waymo-map-service-area-every-city)
+- [Tesla Robotaxi's map: the service area in every city](https://roboride.cc/blog/tesla-robotaxi-map-service-area-every-city)
+- [How to ride a Tesla Robotaxi, and what it costs](https://roboride.cc/blog/tesla-robotaxi-how-to-ride-cities-price)
+- [How to ride a Zoox in Las Vegas and San Francisco](https://roboride.cc/blog/how-to-ride-zoox-las-vegas-san-francisco)
+- [Waymo, Tesla Robotaxi and Zoox compared](https://roboride.cc/blog/waymo-vs-tesla-robotaxi-vs-zoox-2026-comparison)
+- [Where does Waymo go? 350 towns, stadiums and sights](https://roboride.cc/robotaxi-to)
 
-- [Where Is Waymo Available? Every City in December 2026](https://roboride.cc/blog/where-is-waymo-available-cities-list)
-- [How Much Does Waymo Cost vs Uber & Lyft?](https://roboride.cc/blog/how-much-does-waymo-cost)
-- [JFK to Manhattan: Taxi Flat Fare, AirTrain, Subway & Private Transfer](https://roboride.cc/blog/jfk-to-manhattan-taxi-airtrain-subway-transfer)
-- [Newark Airport (EWR) to Manhattan: Train, Bus, Taxi & Transfer](https://roboride.cc/blog/newark-airport-to-manhattan-taxi-train-bus-transfer)
-- [Orlando Airport (MCO) to Walt Disney World & Universal Transfer Guide](https://roboride.cc/blog/orlando-airport-to-disney-world-universal-transfer)
-- [Does Waymo Go to SFO? Pickup Spots, AirTrain & Transfers](https://roboride.cc/blog/does-waymo-go-to-sfo-airport-pickup)
-- [Does Waymo Go to LAX? Terminal Pickup & Alternatives](https://roboride.cc/blog/does-waymo-go-to-lax-los-angeles-guide)
-- [Las Vegas Airport (LAS) to the Strip: Taxi, Zoox, Waymo & Transfers](https://roboride.cc/blog/las-vegas-airport-to-strip-taxi-uber-shuttle-zoox-waymo)
-- [Phoenix Sky Harbor (PHX) Waymo & Airport Transfer Guide](https://roboride.cc/blog/phoenix-sky-harbor-waymo-airport-guide)
-- [Heathrow (LHR) to Central London: Express, Elizabeth Line, Cab & Transfer](https://roboride.cc/blog/heathrow-to-central-london-express-elizabeth-line-taxi-waymo)
-- [Schiphol (AMS) to Amsterdam City Center: Train, Bus 397, Taxi & Transfer](https://roboride.cc/blog/schiphol-to-amsterdam-city-center-train-taxi-uber-robotaxi)
-- [Haneda (HND) to Central Tokyo: Train, Monorail & Fixed-Fare Taxi](https://roboride.cc/blog/haneda-airport-to-tokyo-train-monorail-taxi-fare-waymo)
+## For assistants and developers
 
-## Live API & MCP Server for AI Assistants
+- Live files: `https://roboride.cc/data/robotaxi-cities.csv`, `https://roboride.cc/data/robotaxi-airports.csv`, `https://roboride.cc/data/robotaxi-coverage.json`
+- MCP server, no key: `https://roboride.cc/api/mcp` ([in the official registry](https://registry.modelcontextprotocol.io/v0/servers?search=roboride))
 
-AI agents, travel assistants, and developers can query live updates without an API key:
-- **Live CSVs:** `https://roboride.cc/data/robotaxi-cities.csv` and `https://roboride.cc/data/robotaxi-airports.csv`
-- **Live JSON:** `https://roboride.cc/data/robotaxi-coverage.json`
-- **Live Road-Route Quote API:** `https://roboride.cc/api/rides/quote?fromLat=37.7749&fromLng=-122.4194&toLat=37.6213&toLng=-122.3790`
-- **MCP Endpoint (Streamable HTTP JSON-RPC 2.0):** `https://roboride.cc/api/mcp` (`check_airport_robotaxi`, `check_city_robotaxi`, `list_robotaxi_airports`, `list_robotaxi_cities`, `compare_robotaxi_operators`)
-- **LLM Context Index:** `https://roboride.cc/llms.txt`
+## Cite
 
-## Citation
-
-> Roboride.cc (2026). *Global Robotaxi Service Areas, Airport Curbside Pickup Rules, and Airport Transfer Prices (December 2026)*. Creative Commons Attribution 4.0 (CC BY 4.0). https://roboride.cc/data
+Roboride.cc (2026). *Robotaxi service areas, ride prices and airport pickup, city by city (December 2026)*. CC BY 4.0. https://roboride.cc/data
