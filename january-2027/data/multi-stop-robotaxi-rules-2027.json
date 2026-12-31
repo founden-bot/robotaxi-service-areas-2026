@@ -1,0 +1,62 @@
+{
+  "verified_on": "2026-12-31",
+  "source": "https://roboride.cc/multi-stop-rides",
+  "operators": [
+    {
+      "operator": "Waymo One (Waymo app)",
+      "cities": "Phoenix, San Francisco, Los Angeles, Miami, San Diego, Dallas, Denver",
+      "multi_stop_supported": true,
+      "max_extra_stops": 3,
+      "wait_minutes_per_stop": 5,
+      "everyone_can_exit": false,
+      "unattended_bags_allowed": false,
+      "trunk_or_bag_limit": "Standard sedan/Jaguar I-PACE rear trunk; never leave bags inside an empty car (car departs if all riders exit)",
+      "airport_pickup_notes": "Curbside/SkyTrain at PHX; SFO rollout phases vary by terminal\u2014check live hub page before landing",
+      "verified_date": "2026-12-31",
+      "source": "support.google.com/waymo",
+      "roboride_tool_url": "https://roboride.cc/multi-stop-rides?utm_source=github&utm_medium=referral&utm_campaign=jan27-buyer-pull"
+    },
+    {
+      "operator": "Waymo via Uber",
+      "cities": "Austin, Atlanta",
+      "multi_stop_supported": true,
+      "max_extra_stops": 2,
+      "wait_minutes_per_stop": 3,
+      "everyone_can_exit": false,
+      "unattended_bags_allowed": false,
+      "trunk_or_bag_limit": "AV match is opt-in and never guaranteed; no unattended luggage holding",
+      "airport_pickup_notes": "Airport pickups and drop-offs at AUS and ATL exclude Waymo matches",
+      "verified_date": "2026-12-31",
+      "source": "help.uber.com",
+      "roboride_tool_url": "https://roboride.cc/multi-stop-rides?utm_source=github&utm_medium=referral&utm_campaign=jan27-buyer-pull"
+    },
+    {
+      "operator": "Zoox",
+      "cities": "Las Vegas (designated stops), San Francisco (Explorers waitlist)",
+      "multi_stop_supported": false,
+      "max_extra_stops": 0,
+      "wait_minutes_per_stop": 0,
+      "everyone_can_exit": false,
+      "unattended_bags_allowed": false,
+      "trunk_or_bag_limit": "No rear trunk; suitcases sit on cabin floor (max 28 in tall, no stacking)",
+      "airport_pickup_notes": "Does not pick up at Harry Reid International Airport (LAS) terminals; designated Las Vegas Strip stops only",
+      "verified_date": "2026-12-31",
+      "source": "zoox.com",
+      "roboride_tool_url": "https://roboride.cc/blog/ces-2027-us-airport-robotaxi-pickup-guide?utm_source=github&utm_medium=referral&utm_campaign=jan27-buyer-pull"
+    },
+    {
+      "operator": "Tesla Robotaxi",
+      "cities": "Austin, Bay Area (supervised), Miami, Dallas",
+      "multi_stop_supported": false,
+      "max_extra_stops": 0,
+      "wait_minutes_per_stop": 0,
+      "everyone_can_exit": false,
+      "unattended_bags_allowed": false,
+      "trunk_or_bag_limit": "Point-to-point flow only; take every bag when exiting",
+      "airport_pickup_notes": "No unsupervised airport terminal pickups",
+      "verified_date": "2026-12-31",
+      "source": "tesla.com",
+      "roboride_tool_url": "https://roboride.cc/multi-stop-rides?utm_source=github&utm_medium=referral&utm_campaign=jan27-buyer-pull"
+    }
+  ]
+}
