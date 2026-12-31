@@ -1,0 +1,66 @@
+airport_code,shops_listed,sample_shop,sample_hours,roboride_hub_url
+AMS,3,Vondelpark,09:00-18:00,https://roboride.cc/airports/ams
+ATL,2,College Park Area,07:30-22:30,https://roboride.cc/airports/atl
+AUH,3,Al Nahyan – Ar Ramlah Street,10:00-24:00,https://roboride.cc/airports/auh
+AUS,3,Airport / East Austin,,https://roboride.cc/airports/aus
+BCN,1,Carrer de Jaume Casanovas,always,https://roboride.cc/airports/bcn
+BHX,4,Inside Birmingham New Street Station,always,https://roboride.cc/airports/bhx
+BNA,3,The Gulch,always,https://roboride.cc/airports/bna
+BOS,3,Near Boston Logan International Airport,,https://roboride.cc/airports/bos
+BUR,1,Near Egyptian Theatre,,https://roboride.cc/airports/bur
+BWI,3,E Fort Ave,,https://roboride.cc/airports/bwi
+CDG,3,Gare du Nord – Station,07:30-23:00,https://roboride.cc/airports/cdg
+CIA,3,Ciampino Airport,08:30-13:00|14:30-20:00,https://roboride.cc/airports/cia
+CLT,3,Eagle Lake,,https://roboride.cc/airports/clt
+DAL,3,Outside Dallas Love Field Airport,,https://roboride.cc/airports/dal
+DCA,3,Federal Center,,https://roboride.cc/airports/dca
+DFW,1,Near Grapevine Cnvention Center,,https://roboride.cc/airports/dfw
+DUB,3,Busaras Tram Stop,,https://roboride.cc/airports/dub
+DXB,3,Al Garhoud,always,https://roboride.cc/airports/dxb
+EDI,4,Near Waverley Railway Station,09:00-18:00,https://roboride.cc/airports/edi
+EWR,3,Elizabeth,,https://roboride.cc/airports/ewr
+FCO,2,Via della Spiaggia,,https://roboride.cc/airports/fco
+FLL,3,Fort Lauderdale Airport,,https://roboride.cc/airports/fll
+GLA,3,Platform,always,https://roboride.cc/airports/gla
+GVA,3,Near Avanchets,always,https://roboride.cc/airports/gva
+HND,2,Anamori Inari Station Haneda,,https://roboride.cc/airports/hnd
+HNL,3,Merchant Street Historic District,09:00-18:00,https://roboride.cc/airports/hnl
+IAD,3,Near George Washington University,,https://roboride.cc/airports/iad
+IAH,2,Near Greenspoint Area,,https://roboride.cc/airports/iah
+INN,3,Innsbruck,always,https://roboride.cc/airports/inn
+JFK,3,Springfield Gardens,07:00-24:00,https://roboride.cc/airports/jfk
+LAS,3,East Tropicana Strip Area,always,https://roboride.cc/airports/las
+LAX,3,S Sepulveda Blvd,always,https://roboride.cc/airports/lax
+LGA,3,23rd Avenue,07:00-21:00,https://roboride.cc/airports/lga
+LGB,3,LAX – Los Angeles Airport,always,https://roboride.cc/airports/lgb
+LHR,3,Inside Paddington Station,07:00-23:00,https://roboride.cc/airports/lhr
+LYS,3,Lyon Gare Part Dieu,,https://roboride.cc/airports/lys
+MAD,3,Plaza Mayor de Barajas,,https://roboride.cc/airports/mad
+MAN,3,City Centre – Manchester Piccadilly Station,always,https://roboride.cc/airports/man
+MCO,3,Airport North,,https://roboride.cc/airports/mco
+MIA,3,Miami Airport South,always,https://roboride.cc/airports/mia
+MSP,3,W 50th St,,https://roboride.cc/airports/msp
+MSY,3,Uptown,09:00-22:00,https://roboride.cc/airports/msy
+MUC,1,Near Munich Airport,always,https://roboride.cc/airports/muc
+OAK,2,Washinton Ave,,https://roboride.cc/airports/oak
+ORD,3,O'Hare West Ave,,https://roboride.cc/airports/ord
+ORY,3,Boulevard de Bercy,07:30-23:00,https://roboride.cc/airports/ory
+PDX,3,NE 15th Ave,,https://roboride.cc/airports/pdx
+PHL,3,Near the Avenue of the Arts,,https://roboride.cc/airports/phl
+PHX,3,In Camelback East Village,always,https://roboride.cc/airports/phx
+PIT,1,Robinson Town Centre,,https://roboride.cc/airports/pit
+SAN,3,Near The Loma Club Greens,10:30-20:00,https://roboride.cc/airports/san
+SAT,3,By the Airport Corridor,,https://roboride.cc/airports/sat
+SEA,3,SeaTac Airport Area – Near International Boulevard,always,https://roboride.cc/airports/sea
+SFO,3,SFO,always,https://roboride.cc/airports/sfo
+SIN,1,"Jewel Changi Airport, Terminal 1",always,https://roboride.cc/airports/sin
+SJC,3,The Alameda,,https://roboride.cc/airports/sjc
+SLC,3,Utah State Fairpark & Airport,09:00-17:00,https://roboride.cc/airports/slc
+SNA,3,S Bristol St,,https://roboride.cc/airports/sna
+SZG,3,Near Mirabellplatz,09:00-18:00,https://roboride.cc/airports/szg
+TPA,3,Tampa Westshore – Near West Cypress Street,,https://roboride.cc/airports/tpa
+TRN,3,Near Torino Porta Susa,always,https://roboride.cc/airports/trn
+VCE,3,Fondamente Nove - Campo dei Gesuuti,08:30-22:00,https://roboride.cc/airports/vce
+VRN,3,Near Porta Nuova,,https://roboride.cc/airports/vrn
+YVR,3,Marpole,08:00-24:00,https://roboride.cc/airports/yvr
+ZRH,3,Zürich Old Town – Close to St. Josef,,https://roboride.cc/airports/zrh
