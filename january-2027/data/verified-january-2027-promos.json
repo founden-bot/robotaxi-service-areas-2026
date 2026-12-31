@@ -1,0 +1,51 @@
+{
+  "verified_on": "2026-12-31",
+  "source": "https://roboride.cc/deals",
+  "promos": [
+    {
+      "partner": "Bounce",
+      "category": "Airport & City Luggage Storage (70 airports + 93 venues)",
+      "code": "ROBORIDE",
+      "discount": "5% off storage bookings",
+      "valid_through": "No stated end date",
+      "verified_on": "2026-12-30",
+      "roboride_url": "https://roboride.cc/luggage-storage"
+    },
+    {
+      "partner": "Kiwitaxi",
+      "category": "Private Airport & Alps Ski Transfers (56 verified deadline routes)",
+      "code": "Roboride",
+      "discount": "5% off transfers",
+      "valid_through": "2027-01-10",
+      "verified_on": "2026-12-26",
+      "roboride_url": "https://roboride.cc/airport-transfer-deadline"
+    },
+    {
+      "partner": "Airport.Online (Fast Track)",
+      "category": "Airport Fast Track Security (34 airports)",
+      "code": "ROBORIDEFAST",
+      "discount": "5% off Fast Track (1 use/user)",
+      "valid_through": "2027-06-01",
+      "verified_on": "2026-12-30",
+      "roboride_url": "https://roboride.cc/blog/airport-fast-track-price-by-airport-worth-it"
+    },
+    {
+      "partner": "Airport.Online (Lounges)",
+      "category": "Airport Lounge Day Passes (50 airport hubs)",
+      "code": "ROBORIDE",
+      "discount": "5% off Lounge passes (1 use/user)",
+      "valid_through": "2027-06-01",
+      "verified_on": "2026-12-30",
+      "roboride_url": "https://roboride.cc/lounges"
+    },
+    {
+      "partner": "Ubigi",
+      "category": "Arrival Travel eSIM",
+      "code": "SNOWY",
+      "discount": "15% off data plans",
+      "valid_through": "2027-01-04",
+      "verified_on": "2026-12-13",
+      "roboride_url": "https://roboride.cc/airport-transfer-calculator"
+    }
+  ]
+}
