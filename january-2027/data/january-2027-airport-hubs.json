@@ -1,0 +1,118 @@
+{
+  "verified_on": "2026-12-31",
+  "total_bounce_airports": 65,
+  "total_deadline_routes": 56,
+  "source": "https://roboride.cc/airport-transfer-deadline",
+  "hubs": [
+    {
+      "airport": "LAS",
+      "city": "Las Vegas",
+      "timezone": "America/Los_Angeles",
+      "january_peak": "CES 2027 (Jan 5-8)",
+      "robotaxi_at_terminal": "No (Zoox uses designated Strip stops only)",
+      "transfer_cutoff_hours": "16h Economy/Comfort, 24h vans (Kiwitaxi)",
+      "bounce_storage_listed": true,
+      "promo_codes": "ROBORIDE (5% off Bounce luggage & Airport.Online lounges); ROBORIDEFAST (5% off Fast Track); Roboride (5% off Kiwitaxi thru Jan 10)",
+      "hub_url": "https://roboride.cc/airports/las"
+    },
+    {
+      "airport": "SFO",
+      "city": "San Francisco",
+      "timezone": "America/Los_Angeles",
+      "january_peak": "CES spillovers & Jan tech travel",
+      "robotaxi_at_terminal": "Check live SFO Waymo eligibility & pickup zones",
+      "transfer_cutoff_hours": "16h Economy/Comfort, 24h vans (Kiwitaxi)",
+      "bounce_storage_listed": true,
+      "promo_codes": "ROBORIDE (5% off Bounce & Airport.Online lounges); ROBORIDEFAST (5% off Fast Track)",
+      "hub_url": "https://roboride.cc/airports/sfo"
+    },
+    {
+      "airport": "PHX",
+      "city": "Phoenix",
+      "timezone": "America/Phoenix",
+      "january_peak": "Winter travel & WM Phoenix Open prep",
+      "robotaxi_at_terminal": "Yes (Waymo One at Sky Harbor SkyTrain / curbside)",
+      "transfer_cutoff_hours": "16h Economy/Comfort, 24h vans",
+      "bounce_storage_listed": true,
+      "promo_codes": "ROBORIDE (5% off Bounce & Airport.Online lounges); ROBORIDEFAST (5% off Fast Track)",
+      "hub_url": "https://roboride.cc/airports/phx"
+    },
+    {
+      "airport": "LAX",
+      "city": "Los Angeles",
+      "timezone": "America/Los_Angeles",
+      "january_peak": "Rose Bowl / Jan return flights",
+      "robotaxi_at_terminal": "No terminal curb Waymo (city zone covers Westside/Downtown)",
+      "transfer_cutoff_hours": "16h Economy/Comfort, 24h vans (Kiwitaxi)",
+      "bounce_storage_listed": true,
+      "promo_codes": "ROBORIDE (5% off Bounce & Airport.Online lounges); ROBORIDEFAST (5% off Fast Track); Roboride (5% off Kiwitaxi thru Jan 10)",
+      "hub_url": "https://roboride.cc/airports/lax"
+    },
+    {
+      "airport": "AUS",
+      "city": "Austin",
+      "timezone": "America/Chicago",
+      "january_peak": "Jan business travel",
+      "robotaxi_at_terminal": "No (Uber excludes Waymo matches at AUS)",
+      "transfer_cutoff_hours": "16h Economy/Comfort, 24h vans",
+      "bounce_storage_listed": true,
+      "promo_codes": "ROBORIDE (5% off Bounce & Airport.Online lounges)",
+      "hub_url": "https://roboride.cc/airports/aus"
+    },
+    {
+      "airport": "MIA",
+      "city": "Miami",
+      "timezone": "America/New_York",
+      "january_peak": "Jan winter sun & cruise transfers",
+      "robotaxi_at_terminal": "Check live MIA handoff bridge",
+      "transfer_cutoff_hours": "16h Economy/Comfort, 24h vans (Kiwitaxi)",
+      "bounce_storage_listed": true,
+      "promo_codes": "ROBORIDE (5% off Bounce); Roboride (5% off Kiwitaxi thru Jan 10)",
+      "hub_url": "https://roboride.cc/airports/mia"
+    },
+    {
+      "airport": "LHR",
+      "city": "London Heathrow",
+      "timezone": "Europe/London",
+      "january_peak": "UK New Year return flights (Jan 1-5)",
+      "robotaxi_at_terminal": "No (pre-booked transfer & rail)",
+      "transfer_cutoff_hours": "16h Economy/Comfort, 24h vans (Kiwitaxi)",
+      "bounce_storage_listed": true,
+      "promo_codes": "ROBORIDE (5% off Bounce & Airport.Online lounges); Roboride (5% off Kiwitaxi thru Jan 10)",
+      "hub_url": "https://roboride.cc/airports/lhr"
+    },
+    {
+      "airport": "GVA",
+      "city": "Geneva (Alps Ski)",
+      "timezone": "Europe/Zurich",
+      "january_peak": "Alps ski weeks (Jan 1-31)",
+      "robotaxi_at_terminal": "No (Alps ski transfers & winter-tyre rentals)",
+      "transfer_cutoff_hours": "16h Economy/Comfort, 24h vans (Kiwitaxi)",
+      "bounce_storage_listed": true,
+      "promo_codes": "Roboride (5% off Kiwitaxi ski transfers thru Jan 10); ROBORIDEFAST (5% off Fast Track)",
+      "hub_url": "https://roboride.cc/airports/gva/to/chamonix"
+    },
+    {
+      "airport": "CDG",
+      "city": "Paris Charles de Gaulle",
+      "timezone": "Europe/Paris",
+      "january_peak": "New Year return flights & winter travel",
+      "robotaxi_at_terminal": "No (fixed-fare transfer & RER)",
+      "transfer_cutoff_hours": "16h Economy/Comfort, 24h vans (Kiwitaxi)",
+      "bounce_storage_listed": true,
+      "promo_codes": "ROBORIDE (5% off Bounce & Airport.Online lounges); ROBORIDEFAST (5% off Fast Track); Roboride (5% off Kiwitaxi thru Jan 10)",
+      "hub_url": "https://roboride.cc/airports/cdg"
+    },
+    {
+      "airport": "HND",
+      "city": "Tokyo Haneda",
+      "timezone": "Asia/Tokyo",
+      "january_peak": "Shogatsu / New Year return flights",
+      "robotaxi_at_terminal": "No (pre-booked private transfer / limousine bus)",
+      "transfer_cutoff_hours": "16h regular, 90m urgent request (Haneda-Shibuya Comfort, checked Dec 31 2026)",
+      "bounce_storage_listed": true,
+      "promo_codes": "ROBORIDE (5% off Bounce); Roboride (5% off Kiwitaxi thru Jan 10)",
+      "hub_url": "https://roboride.cc/airport-transfer-deadline?airport=hnd"
+    }
+  ]
+}
