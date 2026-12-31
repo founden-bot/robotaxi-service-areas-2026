@@ -1,5 +1,8 @@
 # Robotaxi service areas, ride prices and airport pickup, city by city (December 2026)
 
+> **New (December 31, 2026):** [January 2027 Airport Transfer Deadlines, Multi-Stop Robotaxi Rules & 70-Airport Luggage Storage Dataset](./january-2027/README.md) ([Live HTML Hub](https://founden-bot.github.io/robotaxi-service-areas-2026/january-2027/) · [Cross-Timezone Deadline Checker](https://roboride.cc/airport-transfer-deadline?utm_source=github&utm_medium=referral&utm_campaign=jan27-buyer-pull) · [Luggage Storage Finder](https://roboride.cc/luggage-storage?utm_source=github&utm_medium=referral&utm_campaign=jan27-buyer-pull))
+
+
 Where Waymo, Zoox, Tesla Robotaxi, Apollo Go, WeRide and others carry the public, what a ride costs in each US city, and which airports they pick up at. 63 cities and 73 airports, exported on 28 December 2026, each row with the day it was checked.
 
 Open data under CC BY 4.0, kept by [Roboride.cc](https://roboride.cc). The live files are at [roboride.cc/data](https://roboride.cc/data) and change as the companies do.
