@@ -1,0 +1,19 @@
+city,landmark_or_venue,operator,covered_jan_2027,verified_notes,roboride_url
+Las Vegas,Las Vegas Convention Center (LVCC),Zoox & Waymo (phased),Yes,Dedicated Zoox stop; CES rolling luggage banned inside halls,https://roboride.cc/robotaxi-to/las-vegas-convention-center
+Las Vegas,The Sphere,Zoox,Yes,Dedicated Zoox pickup/drop-off zone (destination fee applies),https://roboride.cc/robotaxi-to/sphere
+Las Vegas,Allegiant Stadium,Waymo,Yes,Dedicated Waymo pickup/drop-off area (CFP Championship Jan 25),https://roboride.cc/robotaxi-to/allegiant-stadium
+Las Vegas,Caesars Palace & Venetian,Zoox: No; Waymo/Motional: Yes,Partial,Excluded from Zoox resort list; use Waymo or Uber,https://roboride.cc/blog/where-does-zoox-go-in-las-vegas-hotels-stops
+Los Angeles,Disneyland (Anaheim),None,No,~21 miles outside Waymo LA map (Orange County not covered),https://roboride.cc/airports/lax/to/disneyland-anaheim
+Los Angeles,Universal Studios Hollywood,None (by Dec 8 Waymo map),No,~2 miles outside Waymo's Dec 8 2026 official service map despite Nov 3 press reports,https://roboride.cc/robotaxi-to/universal-studios-hollywood
+Los Angeles,Dodger Stadium,Waymo,Yes,Inside Waymo LA map (~0.5 mi inside boundary),https://roboride.cc/robotaxi-to/dodger-stadium
+Los Angeles,SoFi Stadium & Kia Forum,Waymo,Yes,All of Inglewood inside Waymo LA map,https://roboride.cc/robotaxi-to/sofi-stadium
+Los Angeles,Griffith Observatory,None (0.6 mi outside),No,0.6 mi outside Waymo edge; ride Waymo to Vermont/Sunset + DASH bus,https://roboride.cc/robotaxi-to/griffith-observatory
+Los Angeles,Hollywood Bowl,None (0.2 mi outside),No,0.2 mi outside Waymo edge; rideshare Lot C (Purple) 6655 Odin St,https://roboride.cc/robotaxi-to/hollywood-bowl
+Los Angeles,LA Union Station,Waymo,Yes,Inside Waymo LA map (works with LAX FlyAway bus),https://roboride.cc/robotaxi-to/la-union-station
+San Francisco,Union Square / Moscone / Fisherman's Wharf,Waymo,Yes,Full SF city coverage (JPM Healthcare Jan 11-14),https://roboride.cc/cities/san-francisco
+San Francisco,Muir Woods & Sausalito (Marin County),None,No,Waymo stops at Presidio (SF side of Golden Gate Bridge),https://roboride.cc/blog/san-francisco-to-muir-woods-without-a-car-shuttle-uber-tour
+San Francisco,"Oakland, Berkeley & Napa Valley",None,No,Outside Waymo Bay Area Peninsula map; use BART or transfer/tour,https://roboride.cc/airports/sfo/to/napa
+San Francisco,Levi's Stadium (Santa Clara),Waymo,Yes,Exclusive dedicated Waymo lot closer to gates than other rideshares (since Dec 16 2026),https://roboride.cc/stadiums/levis-stadium
+Phoenix,"Downtown Phoenix, Tempe & Old Town Scottsdale",Waymo,Yes,24/7 service from PHX T3/T4 South Door 8; surface streets only during freeway pause,https://roboride.cc/cities/phoenix
+Phoenix,State Farm Stadium (Glendale),None,No,~9 miles outside Waymo Phoenix map,https://roboride.cc/airports/phx/to/state-farm-stadium-glendale
+Phoenix,Sedona & North Scottsdale,None,No,Outside Maricopa/Waymo zone; book rental car or $69/seat shuttle,https://roboride.cc/blog/phoenix-airport-to-sedona-shuttle-or-rental-car
