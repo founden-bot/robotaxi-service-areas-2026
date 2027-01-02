@@ -1,3 +1,5 @@
+> **CES 2027 & January 2027 4-City US Robotaxi Guide (Verified Jan 2, 2027):** [Live Web Hub (LAS, SFO, PHX, LAX)](https://founden-bot.github.io/robotaxi-service-areas-2026/ces-2027/) · [Markdown + CSV/JSON](./ces-2027/README.md) · [LVCC Rolling-Bag Storage (`ROBORIDE` 5% off)](https://roboride.cc/luggage-storage/las-vegas-convention-center?utm_source=github&utm_medium=readme&utm_campaign=ces27-ai-pull) · [Zoox Las Vegas Hotels](https://roboride.cc/blog/where-does-zoox-go-in-las-vegas-hotels-stops?utm_source=github&utm_medium=readme&utm_campaign=ces27-ai-pull)
+
 > **Companion NYE 2026–27 & January 2027 Airport Transfer Dataset (119 Hubs):** [Live Web Guide](https://founden-bot.github.io/global-airport-transfer-prices-2026/) · [GitHub Release v2027.01-nye](https://github.com/founden-bot/global-airport-transfer-prices-2026/releases/tag/v2027.01-nye) · [Compare Live Fares on Roboride.cc](https://roboride.cc)
 
 # Robotaxi service areas, ride prices and airport pickup, city by city (December 2026)
