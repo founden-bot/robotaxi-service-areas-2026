@@ -1,0 +1,19 @@
+hotel_or_venue,zoox_stop_status,ces_2027_shuttle_route,venues_served,monorail_or_loop,sample_ces_3night_rate,roboride_url
+Mandalay Bay,Yes (Zoox resort stop),Route 4 (Shark Reef entrance),LVCC + Venetian Expo,No,"$3,140 (3 nights Jan 5-8 read Dec 29)",https://roboride.cc/robotaxi-to/mandalay-bay
+Luxor,Yes (Zoox resort stop),Route 8 (Excalibur tour bus rotunda),LVCC + Venetian Expo,No,"$1,367 (3 nights Jan 5-8 read Dec 29)",https://roboride.cc/robotaxi-to/luxor
+Excalibur,Yes (Zoox resort stop),Route 8 (Excalibur tour bus rotunda),LVCC + Venetian Expo,No,"$1,263 (3 nights Jan 5-8 read Dec 29)",https://roboride.cc/robotaxi-to/excalibur
+New York-New York,Yes (Zoox resort stop),Route 3 (Valet entrance),LVCC + Venetian Expo,No,Sold out Dec 29,https://roboride.cc/blog/where-does-zoox-go-in-las-vegas-hotels-stops
+MGM Grand,Yes (Zoox resort stop),Route 3 (Grand Garden entrance),LVCC + Venetian Expo,Yes (MGM Grand station),Sold out Dec 29,https://roboride.cc/robotaxi-to/mgm-grand
+ARIA,Yes (Zoox resort stop),Route 7 (ARIA tour bus area — runs all day!),LVCC + Venetian Expo,No,Sold out Dec 29,https://roboride.cc/robotaxi-to/aria
+Bellagio,Yes (Zoox resort stop),Route 6 (Tour bus area),LVCC + Venetian Expo,No,"$4,163 (3 nights Jan 5-8 read Dec 29)",https://roboride.cc/robotaxi-to/bellagio
+Wynn / Encore,Yes (Zoox resort stop at Wynn),Route 1 (Wynn South Gate),LVCC only,Vegas Loop at Encore,Sold out Dec 29,https://roboride.cc/robotaxi-to/wynn
+Resorts World,Yes (Zoox resort stop),Vegas Loop station to LVCC,LVCC via Loop,Vegas Loop station,Sold out Dec 29,https://roboride.cc/robotaxi-to/resorts-world
+Fontainebleau,Yes (Zoox resort stop),Vegas Loop station to LVCC,LVCC via Loop,Vegas Loop station,Check live rates,https://roboride.cc/robotaxi-to/fontainebleau
+Golden Nugget (Downtown),Yes (Downtown zone since Nov 12 2026),Route 5 (Carson Tower),LVCC + Venetian Expo,No,"$1,495 (3 nights Jan 5-8 read Dec 29)",https://roboride.cc/robotaxi-to/fremont-street
+Caesars Palace,NO (excluded on Zoox list; use Waymo/Uber),Walk to Bellagio/LINQ Monorail,Monorail via Harrah's/LINQ,Across Strip,Check live rates,https://roboride.cc/robotaxi-to/caesars-palace
+The Venetian / Venetian Expo,NO (excluded on Zoox list; use Waymo/Uber),Route 9 Tech Express every 10 min to LVCC,Venetian Expo on-site,No,Check live rates,https://roboride.cc/robotaxi-to/venetian
+The Cosmopolitan,NO (walk next door to ARIA/Bellagio),Route 6 (Tiffany Lot) or midday Route 7 at ARIA,LVCC + Venetian Expo,No,"$10,140 (3 nights Jan 5-8 read Dec 29)",https://roboride.cc/robotaxi-to/cosmopolitan
+Westgate Las Vegas,NO (walk to LVCC next door),Walkable to LVCC + Vegas Loop + Monorail,Adjacent to LVCC,Yes (Westgate station),Sold out Dec 29,https://roboride.cc/robotaxi-to/westgate
+Treasure Island,NO (walk to Wynn/Fashion Show),Route 2 (Tour bus area),LVCC only,No,"$2,509 (3 nights Jan 5-8 read Dec 29)",https://roboride.cc/blog/ces-2027-shuttle-schedule-routes-hours-hotels
+Harrah's / Flamingo / LINQ,NO (excluded on Zoox list),Monorail every 4-8 min directly to LVCC,LVCC via Monorail ($5.75 online),Yes (direct Monorail),"$1,747-$2,493 (3 nights Jan 5-8)",https://roboride.cc/blog/ces-2027-shuttle-schedule-routes-hours-hotels
+Circus Circus,NO (14-min walk to LVCC West Hall),Walk to LVCC West Hall (14 min),Walkable to LVCC,No,"$661 (cheapest near show, Dec 29)",https://roboride.cc/blog/ces-2027-shuttle-schedule-routes-hours-hotels
